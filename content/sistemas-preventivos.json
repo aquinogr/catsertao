@@ -15,7 +15,7 @@
       "artigo": "Art. 8º",
       "classificacao": "Residencial Privativa Unifamiliar",
       "exemplos": "Casas residenciais de uma só família (qualquer nº de pavimentos/área).",
-      "observacoes": "Isenção geral: Arts. 2º p.ú. e 8º §1º, ressalvadas vilas e situações definidas por NT do CBMPE. Vila com 100–1.000 unidades: 1 hidrante público; +1 por grupo/fração excedente de 1.000; distância ≤1.000 m; +1 junto a reservatório elevado; instalação regulada por NT. A isenção vale só para as casas: edificações de uso comum do condomínio (clube, salão de festas, academia, portaria) seguem a própria ocupação e têm triagem própria."
+      "observacoes": "Isenção geral: Arts. 2º p.ú. e 8º §1º, ressalvadas vilas e situações definidas por NT do CBMPE. Vila com 100–1.000 unidades: 1 hidrante público; +1 por grupo/fração excedente de 1.000; distância ≤1.000 m; +1 junto a reservatório elevado; instalação regulada por NT. A isenção vale só para as casas: edificações de uso comum do condomínio (clube, salão de festas, academia, portaria) não são isentas: sem isolamento entre si (8 m, Art. 25 §4º), são analisadas pelo maior risco, normalmente Tipo H (Art. 5º §3º)."
     },
     {
       "tipo": "B",
@@ -1141,10 +1141,10 @@
       "prova": "ALEPE id 40641"
     },
     {
-      "dispositivo": "Arts. 2º p.ú., 8º §§3º–4º, 15 §2º IV, 18, 25 §1º",
+      "dispositivo": "Arts. 2º p.ú., 5º §3º, 8º §§1º e 4º, 15 §3º, 25 §§1º e 4º, 254; ET 018",
       "tema": "Condomínio horizontal — áreas comuns",
       "vereditoAnterior": "OMISSO",
-      "resultado": "Tipo A ganhou a pergunta das edificações de uso comum; card de triagem própria (clube/salão H, academia K, administração F) e atalho para a triagem do clube.",
+      "resultado": "Tipo A ganhou a pergunta das edificações de uso comum. Núcleo de uso comum sem isolamento = maior risco (Tipo H); edificação isolada (≥ 8 m ou corta-fogo) segue a própria ocupação. Atalho para a triagem Tipo H. Corrigido após o Geraldo apontar a regra do maior risco.",
       "prova": "ALEPE id 40641, conferido em 26/11/2026"
     },
     {
@@ -1260,8 +1260,8 @@
     },
     "areas-comuns": {
       "titulo": "Edificações de uso comum do condomínio",
-      "texto": "Clube, salão de festas, academia e portaria/administração não são residências unifamiliares, por isso não entram na isenção das casas. Cada uma é enquadrada pela sua ocupação (clube e salão: Tipo H; academia: Tipo K; administração: Tipo F) e precisa de triagem própria.",
-      "artigo": "Art. 2º, parágrafo único, e Art. 8º, §3º, COSCIP-PE",
+      "texto": "Clube, salão de festas, academia e portaria não são residências unifamiliares, por isso não entram na isenção das casas. No mesmo prédio ou sem isolamento entre si, o conjunto é analisado pelo maior risco: Tipo H, por causa do salão/clube (Art. 5º §3º; Art. 15 §3º, a; Enunciado Técnico 018). Só edificações isoladas por espaço aberto de pelo menos 8 m (Art. 25 §4º) ou por separação corta-fogo (Art. 254) seguem cada uma a própria ocupação.",
+      "artigo": "Arts. 2º p.ú., 5º §3º, 15 §3º, 25 §4º e 254, COSCIP-PE; Enunciado Técnico 018",
       "excerto": "Parágrafo único. Ficam isentas das exigências deste Código as edificações residenciais privativas unifamiliares, salvo dentro das condições previstas no artigo 8º e seus parágrafos ou situações a serem definidas por Normas Técnicas expedidas pelo CBMPE."
     }
   },
