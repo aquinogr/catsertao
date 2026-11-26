@@ -15,7 +15,7 @@
       "artigo": "Art. 8º",
       "classificacao": "Residencial Privativa Unifamiliar",
       "exemplos": "Casas residenciais de uma só família (qualquer nº de pavimentos/área).",
-      "observacoes": "Isenção geral: Arts. 2º p.ú. e 8º §1º, ressalvadas vilas e situações definidas por NT do CBMPE. Vila com 100–1.000 unidades: 1 hidrante público; +1 por grupo/fração excedente de 1.000; distância ≤1.000 m; +1 junto a reservatório elevado; instalação regulada por NT."
+      "observacoes": "Isenção geral: Arts. 2º p.ú. e 8º §1º, ressalvadas vilas e situações definidas por NT do CBMPE. Vila com 100–1.000 unidades: 1 hidrante público; +1 por grupo/fração excedente de 1.000; distância ≤1.000 m; +1 junto a reservatório elevado; instalação regulada por NT. A isenção vale só para as casas: edificações de uso comum do condomínio (clube, salão de festas, academia, portaria) seguem a própria ocupação e têm triagem própria."
     },
     {
       "tipo": "B",
@@ -1141,6 +1141,13 @@
       "prova": "ALEPE id 40641"
     },
     {
+      "dispositivo": "Arts. 2º p.ú., 8º §§3º–4º, 15 §2º IV, 18, 25 §1º",
+      "tema": "Condomínio horizontal — áreas comuns",
+      "vereditoAnterior": "OMISSO",
+      "resultado": "Tipo A ganhou a pergunta das edificações de uso comum; card de triagem própria (clube/salão H, academia K, administração F) e atalho para a triagem do clube.",
+      "prova": "ALEPE id 40641, conferido em 26/11/2026"
+    },
+    {
       "dispositivo": "FONTE OFICIAL",
       "tema": "https://legis.alepe.pe.gov.br/texto.aspx?id=40641&tipo=TEXTOATUALIZADO",
       "vereditoAnterior": "ALEPE ID 40641 — Texto Atualizado",
@@ -1247,9 +1254,15 @@
     },
     "reservatorio-vila": {
       "titulo": "Reservatório elevado da vila",
-      "texto": "Marque somente se existir reservatório elevado de abastecimento de água que atenda ao agrupamento. Reservatório apoiado no chão não se enquadra neste inciso.",
-      "artigo": "Art. 8º, §1º, IV, COSCIP-PE",
+      "texto": "Marque se existir reservatório elevado que abasteça o agrupamento. O critério do Código é funcional: elevado é o que abastece por gravidade, sem depender de bomba (Art. 53, §3º). Reservatório no nível do terreno que precisa de bombas de recalque é \"de superfície\" (Art. 53, §4º) e não entra no inciso IV. Na dúvida (ex.: caixa alta apoiada no terreno), confirme com o CBMPE.",
+      "artigo": "Art. 8º, §1º, IV, c/c Art. 53, §§3º e 4º, COSCIP-PE",
       "excerto": "IV - quando da existência de reservatórios elevados de abastecimento de água, que atendam aos agrupamentos, deverá ser instalado, próximo aos ditos reservatórios, um hidrante público de coluna, independentemente dos anteriormente exigidos."
+    },
+    "areas-comuns": {
+      "titulo": "Edificações de uso comum do condomínio",
+      "texto": "Clube, salão de festas, academia e portaria/administração não são residências unifamiliares, por isso não entram na isenção das casas. Cada uma é enquadrada pela sua ocupação (clube e salão: Tipo H; academia: Tipo K; administração: Tipo F) e precisa de triagem própria.",
+      "artigo": "Art. 2º, parágrafo único, e Art. 8º, §3º, COSCIP-PE",
+      "excerto": "Parágrafo único. Ficam isentas das exigências deste Código as edificações residenciais privativas unifamiliares, salvo dentro das condições previstas no artigo 8º e seus parágrafos ou situações a serem definidas por Normas Técnicas expedidas pelo CBMPE."
     }
   },
   "nt106": [
