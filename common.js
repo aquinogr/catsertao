@@ -343,7 +343,7 @@ var CatAuth = (function () {
     { grupo: 'Admin' },
     { tipo: 'pagina', key: 'usuarios', id: 'nav-usuarios', label: 'Usuários', href: 'usuarios.html', hiddenByDefault: true },
     { tipo: 'pagina', key: 'log', id: 'nav-log', label: 'LOG', href: 'log.html', hiddenByDefault: true },
-    { tipo: 'pagina', key: 'hermes', id: 'nav-hermes', label: 'Hermes Agent', href: 'hermes.html', hiddenByDefault: true },
+    { tipo: 'pagina', key: 'hermes', id: 'nav-hermes', label: 'Arquivos Pessoais', href: 'hermes.html', hiddenByDefault: true },
     { tipo: 'pagina', key: 'eventos', id: 'nav-eventos', label: 'Controle de Eventos', href: 'eventos.html', hiddenByDefault: true },
     { tipo: 'pagina', key: 'conta', label: 'Minha Conta', href: 'conta.html' }
   ];

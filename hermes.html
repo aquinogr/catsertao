@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://script.google.com https://script.googleusercontent.com; frame-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hermes Agent — CAT Sertão</title>
+<title>Arquivos Pessoais — CAT Sertão</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0b1020">
 <link rel="icon" type="image/png" href="CAT-SERTAO-SEM-FUNDO.png">
@@ -42,12 +42,19 @@
   .hz-ponte img{ width:64px; height:64px; object-fit:contain; background:#fff; border-radius:10px; padding:5px; }
   .hz-ponte h1{ font-family:'Oswald',sans-serif; font-size:26px; margin:0; color:#fff; letter-spacing:.01em; }
   .hz-ponte p{ margin:0; font-size:15px; line-height:1.65; color:#a7adc6; }
+  .hz-ponte .hz-acoes{
+    display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-top:6px;
+  }
   .hz-ponte a.hz-cta{
-    display:inline-block; margin-top:6px; padding:13px 22px; border-radius:10px;
+    display:inline-flex; align-items:center; justify-content:center; padding:13px 22px; border-radius:10px;
     background:#002060; color:#fff; font-family:'Oswald',sans-serif; font-size:15.5px;
     font-weight:600; letter-spacing:.02em; text-decoration:none; min-height:44px;
   }
   .hz-ponte a.hz-cta:hover{ background:#00308c; }
+  .hz-ponte a.hz-cta.hz-cta-sec{
+    background:#141b2e; border:1px solid #2b3860;
+  }
+  .hz-ponte a.hz-cta.hz-cta-sec:hover{ background:#1d2847; border-color:#E8B302; }
   .hz-ponte a.hz-volta{ color:#8890ab; font-size:13.5px; }
   .hz-ponte a.hz-volta:hover{ color:#E8B302; }
 </style>
@@ -56,14 +63,16 @@
 
 <div class="hz-ponte">
   <img src="CAT-SERTAO-SEM-FUNDO.png" alt="Brasão do CAT Sertão">
-  <h1>Hermes Agent</h1>
+  <h1>Arquivos Pessoais</h1>
   <p>
     O painel mudou de endereço. Agora ele exige login na conta autorizada — o
     Google confirma quem é você antes de a página carregar, em vez de o site
     conferir depois de já ter entregue o conteúdo.
   </p>
-  <a class="hz-cta" id="hz-abrir" href="https://script.google.com/macros/s/AKfycbwzC51UvSLTRcvUgTrhpbHAOQk68HOex6wy_ZdNkm9xHCyPGZqyn6Hh9Y-AXq3bNF6j/exec">Abrir o painel</a>
-  <a class="hz-cta" id="hz-cerebro" style="margin-left:8px" href="https://script.google.com/macros/s/AKfycbwzC51UvSLTRcvUgTrhpbHAOQk68HOex6wy_ZdNkm9xHCyPGZqyn6Hh9Y-AXq3bNF6j/exec?view=cerebro">Segundo Cérebro</a>
+  <div class="hz-acoes">
+    <a class="hz-cta" id="hz-abrir" href="https://script.google.com/macros/s/AKfycbwzC51UvSLTRcvUgTrhpbHAOQk68HOex6wy_ZdNkm9xHCyPGZqyn6Hh9Y-AXq3bNF6j/exec">Abrir o painel</a>
+    <a class="hz-cta hz-cta-sec" id="hz-cerebro" href="https://script.google.com/macros/s/AKfycbwzC51UvSLTRcvUgTrhpbHAOQk68HOex6wy_ZdNkm9xHCyPGZqyn6Hh9Y-AXq3bNF6j/exec?view=cerebro">Segundo Cérebro</a>
+  </div>
   <p style="font-size:13px;">
     Se aparecer uma tela de login do Google, é o esperado: entre com a conta
     de administração do CAT Sertão.
