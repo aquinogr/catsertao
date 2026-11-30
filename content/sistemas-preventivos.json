@@ -151,7 +151,7 @@
       "item": 3,
       "sistema": "Chuveiros Automáticos (Sprinklers)",
       "artigos": "Arts. 107-131: instalação/dimensionamento; Art. 132 revogado; Art. 132-A: exigibilidade; Art. 133: Tipo Q",
-      "criterios": "C/I: ≤930 m²/pav → >8 pav; >930 → >4 pav. D/E/F/G/L/N: ≤930 → >4 pav; >930 → >2 pav. H: >2 pav. M: ≤930 → >8 pav; >930 → >4 pav. O: normas específicas (§7º). Q: norma técnica específica do CBMPE (Art. 133; não atribuir automaticamente à NT 1.06).",
+      "criterios": "C/I: ≤930 m²/pav → >8 pav; >930 → >4 pav. D/E/F/G/L/N: ≤930 → >4 pav; >930 → >2 pav. H: >2 pav. M: ≤930 → >8 pav; >930 → >4 pav. O: normas específicas (§7º). Q: conforme a ocupação indicada no anexo da NT 1.06 (art. 133).",
       "dimensionamento": "§5º: boates, casas de show, casas noturnas, danceterias, discotecas e assemelhados (ambientes fechados) >3.000 pessoas exigem sprinklers. §6º: depósito/estocagem >3.000 m² exige na área de armazenamento. §2º: varandas/corredores com ventilação permanente ≥0,70 m e sem material combustível → ISENTOS. §3º: vestiários >100 m² em edificação com chuveiros → também protegidos. §4º: garagens internas que NÃO atenderem o caput do Art. 27 (isolamento + combate + ventilação) exigem sprinklers NAS GARAGENS — vale para TODA ocupação, inclusive B (não está na tabela). Não é garagem interna: pavimento aberto ao exterior (Art. 27 §1º/§2º: guarda-corpo ≤1,10m c/ abertura livre ≥50% do perímetro acima do nível; abertura ≥0,70m em ≥50% do perímetro no nível/abaixo). §1º: dispensado em sanitários/similares. §8º: pode ser substituído por sistema de gases (data centers, museus etc.).",
       "observacoes": "Art. 132 revogado pelo Dec. 58.690/2025. Garagens internas fechadas: Art. 132-A §4º (não existe 'Art. 27 §4º')."
     },
