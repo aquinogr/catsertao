@@ -15,186 +15,109 @@
 <link rel="icon" type="image/png" href="CAT-SERTAO-SEM-FUNDO.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-512.png">
-<!-- Oswald/Public Sans auto-hospedadas (ver fonts/fonts.css) -- offline as
-     fontes não carregavam do CDN do Google e o layout se deslocava
-     (métricas de fallback diferentes das da fonte real). -->
+<!-- Patua One/Fira Sans auto-hospedadas (ver fonts/fonts.css): offline, as
+     fontes não carregavam do CDN do Google e o layout se deslocava. -->
 <link rel="stylesheet" href="fonts/fonts.css">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="visual.css">
+<link rel="stylesheet" href="portal.css">
 </head>
 <body>
 
 <div id="gate" class="gate">
-  <div class="gate-card u-hidden" id="gate-loading-card">
-    <div class="gate-card-head">
-      <div class="gate-logo"><img src="CAT-SERTAO-SEM-FUNDO.png" alt="Brasão do CAT Sertão"></div>
-      <div class="gate-org">Corpo de Bombeiros Militar de PE</div>
-      <div class="gate-title">CAT Sertão</div>
-    </div>
-    <div class="gate-loading-body">
-      <span class="gate-spinner" aria-hidden="true"></span>
-      <p>Verificando credenciais…</p>
-    </div>
+  <div class="field">
+    <div class="id"><img src="CAT-SERTAO-SEM-FUNDO.png" alt="Brasão do CAT Sertão"><div><h1>Centro de Atividades Técnicas do Sertão</h1><p>Corpo de Bombeiros Militar de Pernambuco</p></div></div>
+    <div class="foto"><svg class="gv" viewBox="0 0 900 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M568 236L611.1 229.6L611.1 242.4zM565.5 260.1L655.9 268.4L651.4 289.4zM338.5 260.1L292.7 276.6L289.9 263.7zM336 236L247.1 246.7L247.1 225.3zM338.5 211.9L291.8 208.6L294.5 195.9zM346 188.8L256.1 160.7L265 140.8zM358.2 167.8L323.1 150L330.4 140zM374.4 149.8L302.1 86L318.4 71.2zM394 135.5L369.4 105.3L380.1 99.1zM416.2 125.7L376.5 39L397.3 32.3zM439.9 120.6L429.6 82.5L442 81.2zM464.1 120.6L462.8 30.8L484.1 33.1zM487.8 125.7L495.5 81.2L507.8 85.2zM510 135.5L550.7 42.5L570.2 53.8zM529.6 149.8L551.7 116L560.9 124.4zM545.8 167.8L613.4 105.4L626 122.9zM558 188.8L599.1 163.3L604.4 175.3zM565.5 211.9L663.7 179.4L668.5 201.6z" fill="var(--gy2)"/><circle cx="452" cy="236" r="100" fill="var(--gsun)" stroke="var(--gi)" stroke-width="5" stroke-linejoin="round"/><path d="M421.9 152Q452.1 156 482.5 154.9Q452.4 150.8 421.9 152zM393 167Q434.6 169 476.1 165.7Q434.5 163.8 393 167zM385 182Q451.6 184 518.2 180.9Q451.6 178.8 385 182zM404.6 197Q463.3 199.8 522 197.5Q463.3 194.6 404.6 197zM394.1 212Q454.5 214.7 514.9 212.3Q454.5 209.5 394.1 212zM367.2 227Q451.6 228.7 535.9 225.2Q451.5 223.5 367.2 227zM394.1 242Q453.8 244 513.5 240.9Q453.8 238.8 394.1 242zM391.3 257Q451 259 510.6 255.8Q450.9 253.8 391.3 257zM403 272Q448.3 273.8 493.5 270.5Q448.2 268.6 403 272zM399.2 287Q449 290.7 498.8 289.3Q449.1 285.5 399.2 287zM411.9 302Q457.1 306 502.4 304.9Q457.2 300.8 411.9 302zM408.1 317Q446.5 320.4 485 318.5Q446.6 315.2 408.1 317zM437.2 332Q450.2 333.2 462.5 329.2Q449.6 328 437.2 332z" fill="var(--gp)"/><path d="M-160 428C-111 420 -80 270 -62 240L-3.2 236L192.8 239L241.8 242C255.8 276 285.9 418 330 428z" fill="var(--gm)" stroke="var(--gi)" stroke-width="5" stroke-linejoin="round"/><path d="M-54 251.6Q-85.3 310.6 -111.7 371.9Q-80.4 312.9 -54 251.6zM-37 252.3Q-63.2 306.9 -84.5 363.7Q-58.3 309 -37 252.3zM-19.9 251.2Q-39.1 295.3 -53.2 341.3Q-34 297.2 -19.9 251.2zM-2.9 250.5Q-23.2 307.2 -38.3 365.6Q-18 308.8 -2.9 250.5zM14.2 252Q-1.5 302.2 -11.9 353.6Q3.8 303.5 14.2 252zM31.2 249.8Q14.4 322.3 2.9 395.8Q19.7 323.3 31.2 249.8zM48.3 247.4Q37.1 309.1 31.4 371.6Q42.5 309.8 48.3 247.4zM65.3 250.9Q57.4 312.6 54.9 374.8Q62.8 313.1 65.3 250.9zM82.4 251.9Q77.6 325.9 78.2 400Q83 326 82.4 251.9zM99.4 249.3Q98 294.1 101.9 338.8Q103.4 294 99.4 249.3zM116.5 247.1Q118.9 309.8 126.7 372Q124.3 309.3 116.5 247.1zM133.5 248Q138.1 301.4 148.1 354.1Q143.5 300.7 133.5 248zM150.6 247.4Q155.3 286.3 165.3 324.3Q160.6 285.3 150.6 247.4zM167.6 247.8Q181.3 314.8 200.3 380.6Q186.6 313.5 167.6 247.8zM184.7 249.3Q195.3 293.3 211.1 335.6Q200.5 291.7 184.7 249.3zM201.7 247.5Q224.3 319.4 252 389.5Q229.4 317.6 201.7 247.5zM218.8 250.3Q237.9 302.7 262 353Q242.8 300.6 218.8 250.3zM235.8 251.9Q266.5 322.4 302.1 390.5Q271.4 320.1 235.8 251.9z" fill="var(--gi)"/><path d="M560 428C601.6 420 625.2 286 643.2 256L705.6 252L903.2 255L955.2 258C969.2 292 1017.6 418 1080 428z" fill="var(--gm)" stroke="var(--gi)" stroke-width="5" stroke-linejoin="round"/><path d="M651.2 264.7Q618.7 327.7 591.1 393Q623.6 330 651.2 264.7zM667.8 265.2Q645.9 310.3 629 357.5Q650.8 312.4 667.8 265.2zM684.3 268.7Q658.1 330.7 637 394.6Q663.2 332.6 684.3 268.7zM700.9 264.1Q687 299.5 678.2 336.6Q692.1 301.1 700.9 264.1zM717.4 264.4Q704.5 303 696.9 343Q709.8 304.4 717.4 264.4zM734 266.5Q721.1 314.2 713.4 363Q726.4 315.3 734 266.5zM750.5 263Q741.5 303.8 737.8 345.4Q746.9 304.6 750.5 263zM767.1 265.2Q759.5 311.2 757.4 357.8Q764.9 311.8 767.1 265.2zM783.6 268.7Q778.2 318.9 778.2 369.5Q783.6 319.2 783.6 268.7zM800.2 266.1Q797.5 322.7 800.2 379.3Q802.9 322.7 800.2 266.1zM816.8 267.1Q816.9 320.4 822.4 373.5Q822.3 320.1 816.8 267.1zM833.3 268.4Q834 298.9 840.1 328.9Q839.4 298.3 833.3 268.4zM849.9 268.2Q856.7 327.7 868.9 386.4Q862 326.9 849.9 268.2zM866.4 265.4Q876.6 327.1 892 387.8Q881.9 326 866.4 265.4zM883 263.6Q892.3 310.6 906.9 356.2Q897.6 309.2 883 263.6zM899.5 263.4Q914.2 319.9 934 374.8Q919.3 318.3 899.5 263.4zM916.1 264.3Q925.6 298 940.1 329.9Q930.7 296.2 916.1 264.3zM932.6 265Q945.4 302.3 963.2 337.5Q950.4 300.2 932.6 265zM949.2 263Q961.9 297 979.6 328.8Q966.8 294.8 949.2 263z" fill="var(--gi)"/><path d="M250 428C289 420 310 352 328 322L374.8 318L499.6 321L538.6 324C552.6 358 589.3 418 640 428z" fill="var(--gm)" stroke="var(--gi)" stroke-width="5" stroke-linejoin="round"/><path d="M336 329.6Q322.9 351.2 314.8 375Q327.8 353.4 336 329.6zM352.4 329.2Q339 356.4 330.6 385.5Q344 358.3 352.4 329.2zM368.8 332.7Q353.6 370.9 343.6 410.8Q358.7 372.6 368.8 332.7zM385.1 330.5Q377.2 352.1 374.6 374.9Q382.5 353.3 385.1 330.5zM401.5 331.2Q394.6 357.5 393 384.7Q399.9 358.4 401.5 331.2zM417.9 334.1Q413.5 353.6 414.5 373.6Q418.9 354.1 417.9 334.1zM434.3 331.8Q431.6 374.2 434.3 416.7Q437 374.2 434.3 331.8zM450.7 329.5Q450.4 360.7 455.5 391.4Q455.8 360.3 450.7 329.5zM467.1 331.1Q467.8 352.2 473.8 372.6Q473.1 351.4 467.1 331.1zM483.5 334Q486.8 358 495.4 380.6Q492 356.6 483.5 334zM499.8 329.1Q504.4 353.1 514.2 375.5Q509.6 351.5 499.8 329.1zM516.2 332.2Q530.2 374.4 549.2 414.6Q535.2 372.4 516.2 332.2zM532.6 332.3Q540.8 354.7 553.7 374.8Q545.6 352.3 532.6 332.3z" fill="var(--gi)"/><path d="M250 120q13.2 -16.5 30.8 -6.6q-13.2 0 -18.7 9.9l9.9 7.7q-14.3 2.2 -22 -3.3q-7.7 -11 -26.4 -9.9q13.2 -8.8 26.4 2.2z" fill="var(--gy2)"/><path d="M196 150q9.6 -12 22.4 -4.8q-9.6 0 -13.6 7.2l7.2 5.6q-10.4 1.6 -16 -2.4q-5.6 -8 -19.2 -7.2q9.6 -6.4 19.2 1.6z" fill="var(--gy2)"/><path d="M640 104q10.8 -13.5 25.2 -5.4q-10.8 0 -15.3 8.1l8.1 6.3q-11.7 1.8 -18 -2.7q-6.3 -9 -21.6 -8.1q10.8 -7.2 21.6 1.8z" fill="var(--gy2)"/><path d="M52 424V366H126V424z" fill="var(--gw)" stroke="var(--gi)" stroke-width="4.5" stroke-linejoin="round"/><path d="M81.6 424v-30.2h14.8v30.2z" fill="var(--gi)"/><path d="M61.6 406.6v-13.9h11.1v13.9z" fill="var(--gi)"/><path d="M105.3 406.6v-13.9h11.1v13.9z" fill="var(--gi)"/><path d="M57 381.1h64" fill="none" stroke="var(--gi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M214 424V366Q231.5 366 235 354Q249 342 263 354Q266.5 366 284 366V424z" fill="var(--gw)" stroke="var(--gi)" stroke-width="4.5" stroke-linejoin="round"/><path d="M242 424v-30.2h14v30.2z" fill="var(--gi)"/><path d="M223.1 406.6v-13.9h10.5v13.9z" fill="var(--gi)"/><path d="M264.4 406.6v-13.9h10.5v13.9z" fill="var(--gi)"/><path d="M219 381.1h60" fill="none" stroke="var(--gi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M290 424v-84l46-38 46 38v84z" fill="var(--gw)" stroke="var(--gi)" stroke-width="5" stroke-linejoin="round"/><path d="M382 424v-150l22-30 22 30v150z" fill="var(--gw)" stroke="var(--gi)" stroke-width="5" stroke-linejoin="round"/><path d="M404 244v-30m-10 11h20M336 302v-22m-8 8h16" fill="none" stroke="var(--gy2)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M324 424v-34a12 12 0 0124 0v34zM395 318v-18a9 9 0 0118 0v18zM397 424v-26h14v26z" fill="var(--gi)"/><circle cx="336" cy="352" r="10" fill="var(--ga)" stroke="var(--gi)" stroke-width="4" stroke-linejoin="round"/><path d="M388 336Q397.2 337.6 406.3 336Q397.2 334.4 388 336zM388 349Q400.2 350.6 412.3 349Q400.2 347.4 388 349zM388 362Q402.9 363.6 417.7 362Q402.9 360.4 388 362zM388 375Q402.2 376.6 416.4 375Q402.2 373.4 388 375zM388 388Q401.2 389.6 414.4 388Q401.2 386.4 388 388z" fill="var(--gi)"/><path d="M383 328h42M294 374h84" fill="none" stroke="var(--gi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M440 424V368H458.5V356H487.5V368H506V424z" fill="var(--ga)" stroke="var(--gi)" stroke-width="4.5" stroke-linejoin="round"/><path d="M466.4 424v-29.1h13.2v29.1z" fill="var(--gi)"/><path d="M448.6 407.2v-13.4h9.9v13.4z" fill="var(--gi)"/><path d="M487.5 407.2v-13.4h9.9v13.4z" fill="var(--gi)"/><path d="M445 382.6h56" fill="none" stroke="var(--gi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M870 424V364H892.4V352H927.6V364H950V424z" fill="var(--gw)" stroke="var(--gi)" stroke-width="4.5" stroke-linejoin="round"/><path d="M902 424v-31.2h16v31.2z" fill="var(--gi)"/><path d="M880.4 406v-14.4h12v14.4z" fill="var(--gi)"/><path d="M927.6 406v-14.4h12v14.4z" fill="var(--gi)"/><path d="M875 379.6h70" fill="none" stroke="var(--gi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-160 424Q-134.8 422.7 -109.6 422.7Q-74.1 424.3 -38.7 425.1Q-12.1 421.2 14.5 425.2Q54.2 427.5 93.9 425.2Q130.3 426.4 166.6 422.9Q197 422.6 227.3 422.1Q247.9 421.8 268.5 423Q302.3 428.6 336.2 423.8Q374.9 428.9 413.6 425.8Q440.9 421.2 468.2 422.9Q492.2 421 516.1 424.5Q554.1 427.4 592.1 423.9Q625.2 427 658.2 422.3Q691.4 428.1 724.7 425.1Q759.7 423.8 794.7 422.7Q830.4 422.3 866.2 425.2Q905.7 423 945.1 423.6Q984 426.2 1023 422.7Q1045.5 420.5 1068 425.6Q1074 420.5 1080 425.3V510H-160z" fill="var(--gi)"/><path d="M-131 437Q-96.9 438.9 -62.9 436.1Q-97 434.2 -131 437zM-42.9 437Q-29.7 440.9 -16 439.8Q-29.2 435.9 -42.9 437zM22.2 437Q65.1 439.6 108 436.6Q65.1 434 22.2 437zM160 437Q179.8 438.3 199.5 435.5Q179.7 434.2 160 437zM224.6 437Q256.4 438.5 288.1 435.6Q256.3 434.1 224.6 437zM308.1 437Q350.3 438.8 392.4 436.1Q350.2 434.3 308.1 437zM433.2 437Q475.2 439.6 517.1 436.5Q475.1 433.9 433.2 437zM554.2 437Q584.2 438.7 614.2 437.1Q584.2 435.4 554.2 437zM648.4 437Q667.5 438.2 686.2 434Q667.1 432.8 648.4 437zM708.1 437Q736.2 440.1 764.4 438.4Q736.3 435.3 708.1 437zM793.4 437Q823 439.9 852.6 437.3Q823 434.5 793.4 437zM871.4 437Q902.4 438.2 933.3 435.5Q902.3 434.3 871.4 437zM982.8 437Q1012.1 439.8 1041.3 437.4Q1012.1 434.5 982.8 437zM-157.8 450Q-125.2 452.3 -92.6 450Q-125.2 447.7 -157.8 450zM-46.8 450Q-19.3 452.4 8.2 450.2Q-19.3 447.8 -46.8 450zM65.5 450Q100.8 454 136.2 452.3Q101 448.2 65.5 450zM162.2 450Q193 454.1 224 452.7Q193.2 448.6 162.2 450zM244.3 450Q261.2 451.5 278.1 449.7Q261.2 448.1 244.3 450zM303.2 450Q318.4 453.2 333.8 451Q318.6 447.8 303.2 450zM389.1 450Q406.9 453.2 425 451.3Q407.1 448.1 389.1 450zM445.6 450Q486.7 453.3 528.1 452.8Q486.9 449.5 445.6 450zM585.9 450Q611.6 452.9 637.4 449.9Q611.6 447 585.9 450zM689.7 450Q707.8 452.1 726 449.6Q707.8 447.5 689.7 450zM755.6 450Q774.9 452.1 794.1 448.9Q774.8 446.8 755.6 450zM809 450Q839.7 451.4 870.5 449.6Q839.7 448.2 809 450zM899.7 450Q932.7 451.7 965.6 450.1Q932.7 448.3 899.7 450zM1025 450Q1063.1 453.2 1101.4 452.8Q1063.3 449.7 1025 450zM-178 463Q-140.1 464.1 -102.2 461.6Q-140.1 460.5 -178 463zM-68.7 463Q-26.6 465.9 15.6 464.9Q-26.5 462 -68.7 463zM36.5 463Q78.9 465.8 121.3 463.4Q78.9 460.6 36.5 463zM139.4 463Q154.2 465.8 169.1 464.1Q154.3 461.4 139.4 463zM186.4 463Q229.4 466.1 272.5 463.8Q229.5 460.7 186.4 463zM290.3 463Q330.8 464.5 371.1 460.4Q330.6 458.9 290.3 463zM406 463Q429.8 466.1 453.7 463.3Q429.9 460.3 406 463zM480 463Q497.1 465 514.3 463.2Q497.2 461.1 480 463zM533.3 463Q551.6 463.5 569.7 460.3Q551.4 459.8 533.3 463zM598 463Q620.7 465.8 643.5 464.6Q620.8 461.8 598 463zM680.5 463Q699.3 464.2 717.9 462.1Q699.2 460.9 680.5 463zM743.4 463Q756.8 466.1 770.4 464.4Q757.1 461.3 743.4 463zM793.1 463Q821.3 466.1 849.5 465.6Q821.4 462.6 793.1 463zM901.2 463Q928 465.8 954.9 463Q928 460.2 901.2 463zM986.9 463Q1016.1 466.5 1045.4 464.1Q1016.2 460.6 986.9 463zM1075.1 463Q1114.7 466.1 1154.4 464.2Q1114.8 461.1 1075.1 463zM-162.6 476Q-147.8 476.6 -133.1 473.8Q-148 473.2 -162.6 476zM-85.1 476Q-63.8 476.7 -42.7 474Q-64 473.3 -85.1 476zM10 476Q50.8 478.5 91.7 477Q50.9 474.5 10 476zM116.9 476Q139.2 477.7 161.6 475.8Q139.2 474.1 116.9 476zM196.1 476Q217.3 480.3 239 478.8Q217.7 474.4 196.1 476zM278.1 476Q298.8 479.4 319.8 478.8Q299.1 475.4 278.1 476zM350.2 476Q363.3 477.9 376.2 475.3Q363.1 473.4 350.2 476zM413.4 476Q432.8 477.6 452.2 476Q432.8 474.4 413.4 476zM478.4 476Q494.3 477.4 510.1 475.4Q494.2 474 478.4 476zM525.2 476Q548 477.6 570.6 474.4Q547.8 472.8 525.2 476zM609 476Q646 479.1 683 476.9Q646 473.9 609 476zM737.5 476Q763 478.5 788.4 475Q762.9 472.5 737.5 476zM809.3 476Q845.4 478.1 881.6 476.9Q845.4 474.8 809.3 476zM934 476Q975.5 479 1017.1 476.8Q975.6 473.8 934 476zM1068.5 476Q1085.9 478.4 1103.4 476.1Q1085.9 473.8 1068.5 476zM-139.8 489Q-100.3 492.1 -60.9 489.5Q-100.3 486.4 -139.8 489zM-15.5 489Q19.8 489.8 54.9 487.4Q19.7 486.5 -15.5 489zM75 489Q99.7 490.6 124.1 486.6Q99.4 485 75 489zM163.8 489Q196.9 491.9 230 489.8Q196.9 486.8 163.8 489zM266.5 489Q279.4 492.5 292.7 490.8Q279.8 487.3 266.5 489zM329.8 489Q359.9 491.2 390.1 490Q360 487.8 329.8 489zM438 489Q459.2 489.7 480.1 486.4Q458.9 485.8 438 489zM527.7 489Q547.1 492.7 566.8 490.4Q547.4 486.8 527.7 489zM603.5 489Q628.8 491.5 654 488.9Q628.8 486.4 603.5 489zM703.3 489Q736 491.1 768.8 489.9Q736.1 487.7 703.3 489zM789.6 489Q810.6 491.8 831.8 490.5Q810.8 487.7 789.6 489zM871.9 489Q885.5 489.6 898.7 486.4Q885.1 485.7 871.9 489zM943.6 489Q978.8 491.5 1013.9 490.1Q978.8 487.5 943.6 489zM1051.7 489Q1079.6 490.7 1107.4 488.8Q1079.6 487.1 1051.7 489zM-170 502Q-125.8 504.9 -81.4 504.6Q-125.7 501.7 -170 502zM-46.3 502Q-7.2 505.6 32.1 504.8Q-7 501.2 -46.3 502zM58.5 502Q78.1 505.2 97.9 504.7Q78.3 501.4 58.5 502zM138.7 502Q156.2 505 173.8 502.1Q156.2 499.1 138.7 502zM193.9 502Q233.1 504.9 272.3 502.1Q233.1 499.2 193.9 502zM318.7 502Q339 505.5 359.5 504.4Q339.2 500.9 318.7 502zM374.7 502Q387.8 504.2 400.9 502Q387.8 499.7 374.7 502zM428.8 502Q446.3 503.6 463.8 501.1Q446.2 499.5 428.8 502zM516.4 502Q529.3 505.5 542.5 503.5Q529.6 500 516.4 502zM562.1 502Q604.7 505.5 647.4 503.3Q604.8 499.8 562.1 502zM674.7 502Q699.6 504.7 724.5 501.4Q699.6 498.7 674.7 502zM765.6 502Q790.2 503.8 814.7 501.6Q790.1 499.8 765.6 502zM830.9 502Q847 505 863.4 504Q847.3 501 830.9 502zM920.5 502Q941.5 503.6 962.4 500.6Q941.4 499 920.5 502zM985.2 502Q1009.9 506.2 1035 504.7Q1010.3 500.5 985.2 502z" fill="var(--gp)"/><g transform="translate(566 444) scale(0.96)"><path d="M118-120v14M262-120v14" fill="none" stroke="var(--gi)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M96-138H284M96-121H284M112-138v17M136-138v17M160-138v17M184-138v17M208-138v17M232-138v17M256-138v17" fill="none" stroke="var(--gi)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M96-138H284M96-121H284M112-138v17M136-138v17M160-138v17M184-138v17M208-138v17M232-138v17M256-138v17" fill="none" stroke="var(--gw)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M0-22V-62L22-106H84V-22z" fill="var(--gr)" stroke="var(--gi)" stroke-width="5" stroke-linejoin="round"/><path d="M84-22V-106H288V-22z" fill="var(--gr)" stroke="var(--gi)" stroke-width="5" stroke-linejoin="round"/><path d="M13-64L30-97H56V-64z" fill="var(--gw)" stroke="var(--gi)" stroke-width="4" stroke-linejoin="round"/><path d="M66-97h10v75h-10z" fill="var(--gw)" stroke="var(--gi)" stroke-width="3" stroke-linejoin="round"/><path d="M28-106v-11h24v11z" fill="var(--ga)" stroke="var(--gi)" stroke-width="4" stroke-linejoin="round"/><path d="M102-92h46v40h-46z" fill="var(--gw)" stroke="var(--gi)" stroke-width="4" stroke-linejoin="round"/><path d="M107-82h36M107-72h36M107-62h36" fill="none" stroke="var(--gi)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M160-92h46v40h-46z" fill="var(--gw)" stroke="var(--gi)" stroke-width="4" stroke-linejoin="round"/><path d="M165-82h36M165-72h36M165-62h36" fill="none" stroke="var(--gi)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M218-92h46v40h-46z" fill="var(--gw)" stroke="var(--gi)" stroke-width="4" stroke-linejoin="round"/><path d="M223-82h36M223-72h36M223-62h36" fill="none" stroke="var(--gi)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M84-46H288v9H84z" fill="var(--gp)" stroke="var(--gi)" stroke-width="3" stroke-linejoin="round"/><path d="M96 -29Q103.2 -27.3 110.4 -29Q103.2 -30.7 96 -29zM117 -29Q125.2 -27.3 133.4 -29Q125.2 -30.7 117 -29zM138 -29Q146.3 -27.3 154.6 -29Q146.3 -30.7 138 -29zM159 -29Q165.9 -27.3 172.8 -29Q165.9 -30.7 159 -29zM180 -29Q187.5 -27.3 195 -29Q187.5 -30.7 180 -29zM201 -29Q206.2 -27.3 211.3 -29Q206.2 -30.7 201 -29zM222 -29Q229.6 -27.3 237.1 -29Q229.6 -30.7 222 -29zM243 -29Q249.6 -27.3 256.2 -29Q249.6 -30.7 243 -29zM264 -29Q271.6 -27.3 279.3 -29Q271.6 -30.7 264 -29z" fill="var(--gp)"/><path d="M-8-22h14v10H-8zM282-22h14v10h-14z" fill="var(--gi)"/><circle cx="50" cy="-18" r="21" fill="var(--gi)"/><circle cx="50" cy="-18" r="8" fill="var(--gw)"/><circle cx="206" cy="-18" r="21" fill="var(--gi)"/><circle cx="206" cy="-18" r="8" fill="var(--gw)"/><circle cx="252" cy="-18" r="21" fill="var(--gi)"/><circle cx="252" cy="-18" r="8" fill="var(--gw)"/></g><path d="M120 458V208" fill="none" stroke="var(--gi)" stroke-width="41" stroke-linecap="round" stroke-linejoin="round"/><path d="M120 373H65.4Q50.7 373 50.7 356.2V263" fill="none" stroke="var(--gi)" stroke-width="41" stroke-linecap="round" stroke-linejoin="round"/><path d="M120 338H164.1Q180.9 338 180.9 321.2V233" fill="none" stroke="var(--gi)" stroke-width="41" stroke-linecap="round" stroke-linejoin="round"/><path d="M120 458V208" fill="none" stroke="var(--gg)" stroke-width="31.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M120 373H65.4Q50.7 373 50.7 356.2V263" fill="none" stroke="var(--gg)" stroke-width="31.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M120 338H164.1Q180.9 338 180.9 321.2V233" fill="none" stroke="var(--gg)" stroke-width="31.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M101.1 208l-9.5 -6.3M138.9 208l9.5 -6.3M101.1 230.1l-9.5 -6.3M138.9 230.1l9.5 -6.3M101.1 252.1l-9.5 -6.3M138.9 252.1l9.5 -6.3M101.1 274.2l-9.5 -6.3M138.9 274.2l9.5 -6.3M101.1 296.2l-9.5 -6.3M138.9 296.2l9.5 -6.3M101.1 318.3l-9.5 -6.3M138.9 318.3l9.5 -6.3M101.1 340.3l-9.5 -6.3M138.9 340.3l9.5 -6.3M101.1 362.4l-9.5 -6.3M138.9 362.4l9.5 -6.3M101.1 384.4l-9.5 -6.3M138.9 384.4l9.5 -6.3M101.1 406.5l-9.5 -6.3M138.9 406.5l9.5 -6.3M101.1 428.5l-9.5 -6.3M138.9 428.5l9.5 -6.3M31.8 263l-9.5 -6.3M69.6 263l9.5 -6.3M31.8 285.1l-9.5 -6.3M69.6 285.1l9.5 -6.3M31.8 307.1l-9.5 -6.3M69.6 307.1l9.5 -6.3M31.8 329.2l-9.5 -6.3M69.6 329.2l9.5 -6.3M31.8 351.2l-9.5 -6.3M69.6 351.2l9.5 -6.3M162 233l-9.5 -6.3M199.8 233l9.5 -6.3M162 255.1l-9.5 -6.3M199.8 255.1l9.5 -6.3M162 277.1l-9.5 -6.3M199.8 277.1l9.5 -6.3M162 299.2l-9.5 -6.3M199.8 299.2l9.5 -6.3M162 321.2l-9.5 -6.3M199.8 321.2l9.5 -6.3" fill="none" stroke="var(--gi)" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M112.7 211.2Q110.4 224.7 112.7 238.2Q114.9 224.7 112.7 211.2zM112.7 243.6Q110.4 263.9 112.7 284.1Q114.9 263.9 112.7 243.6zM112.7 289.9Q110.4 305.3 112.7 320.8Q114.9 305.3 112.7 289.9zM112.7 327.5Q110.4 341.1 112.7 354.7Q114.9 341.1 112.7 327.5zM112.7 363.1Q110.4 383.8 112.7 404.6Q114.9 383.8 112.7 363.1zM112.7 410.9Q110.4 428.3 112.7 445.7Q114.9 428.3 112.7 410.9zM121 210.5Q118.8 225.1 121 239.7Q123.3 225.1 121 210.5zM121 245.7Q118.8 257.9 121 270.1Q123.3 257.9 121 245.7zM121 276.2Q118.8 296.2 121 316.2Q123.3 296.2 121 276.2zM121 323.6Q118.8 336.4 121 349.2Q123.3 336.4 121 323.6zM121 358.3Q118.8 379.2 121 400.2Q123.3 379.2 121 358.3zM121 407.3Q118.8 419.3 121 431.2Q123.3 419.3 121 407.3zM121 437.3Q118.8 443.7 121 450Q123.3 443.7 121 437.3zM129.4 206.7Q127.2 219.7 129.4 232.8Q131.7 219.7 129.4 206.7zM129.4 239.1Q127.2 255.6 129.4 272Q131.7 255.6 129.4 239.1zM129.4 281Q127.2 299.4 129.4 317.8Q131.7 299.4 129.4 281zM129.4 324.8Q127.2 339.6 129.4 354.4Q131.7 339.6 129.4 324.8zM129.4 361.9Q127.2 376.4 129.4 390.8Q131.7 376.4 129.4 361.9zM129.4 397.5Q127.2 408.6 129.4 419.8Q131.7 408.6 129.4 397.5zM129.4 426.2Q127.2 438.1 129.4 450Q131.7 438.1 129.4 426.2zM43.4 265Q41.1 282.1 43.4 299.2Q45.6 282.1 43.4 265zM43.4 308.1Q41.1 320.9 43.4 333.7Q45.6 320.9 43.4 308.1zM43.4 340Q41.1 353.2 43.4 366.3Q45.6 353.2 43.4 340zM51.8 264.6Q49.5 285.1 51.8 305.6Q54 285.1 51.8 264.6zM51.8 314.4Q49.5 334.1 51.8 353.7Q54 334.1 51.8 314.4zM60.2 261.3Q57.9 279.2 60.2 297.2Q62.4 279.2 60.2 261.3zM60.2 306.2Q57.9 321.6 60.2 337.1Q62.4 321.6 60.2 306.2zM60.2 344.8Q57.9 355.3 60.2 365.8Q62.4 355.3 60.2 344.8zM173.6 238.4Q171.3 257.6 173.6 276.8Q175.8 257.6 173.6 238.4zM173.6 285.6Q171.3 306.3 173.6 327Q175.8 306.3 173.6 285.6zM182 231.9Q179.7 244 182 256.1Q184.2 244 182 231.9zM182 263.6Q179.7 281.2 182 298.9Q184.2 281.2 182 263.6zM182 308.1Q179.7 320.5 182 333Q184.2 320.5 182 308.1zM190.3 237.1Q188.1 252.4 190.3 267.7Q192.6 252.4 190.3 237.1zM190.3 275.3Q188.1 286.2 190.3 297.1Q192.6 286.2 190.3 275.3zM190.3 305.7Q188.1 318.6 190.3 331.5Q192.6 318.6 190.3 305.7z" fill="var(--gi)"/><circle cx="114.8" cy="190.2" r="7.9" fill="var(--gr)" stroke="var(--gi)" stroke-width="3" stroke-linejoin="round"/><circle cx="45.5" cy="245.2" r="7.9" fill="var(--gr)" stroke="var(--gi)" stroke-width="3" stroke-linejoin="round"/><circle cx="175.7" cy="215.2" r="7.9" fill="var(--gr)" stroke="var(--gi)" stroke-width="3" stroke-linejoin="round"/><path d="M30 449Q15.5 437.9 -2.1 433.3Q12.4 444.4 30 449zM30 449Q20.9 435.6 6.9 427.5Q16 440.9 30 449zM30 449Q25.5 434.5 14.8 423.6Q19.3 438.2 30 449zM30 449Q29.2 432.8 21.5 418.4Q22.3 434.7 30 449zM30 449Q33.6 430.3 30 411.6Q26.4 430.3 30 449zM30 449Q38.6 431.6 40.4 412.3Q31.7 429.7 30 449zM30 449Q40.6 438.3 45.1 423.8Q34.4 434.6 30 449zM30 449Q42.7 441.9 50.5 429.6Q37.8 436.7 30 449zM30 449Q46.8 444.7 60.5 433.9Q43.6 438.2 30 449z" fill="var(--gi)"/><path d="M884 441Q868.4 429 849.3 424.3Q864.9 436.2 884 441zM884 441Q873.3 425.9 857.3 416.6Q868 431.8 884 441zM884 441Q878.5 424.4 866.3 411.9Q871.7 428.5 884 441zM884 441Q882.3 420.4 872.9 402Q874.6 422.6 884 441zM884 441Q888 425.4 884 409.8Q880 425.4 884 441zM884 441Q892.7 424.9 893.7 406.6Q885 422.7 884 441zM884 441Q897.3 427 903.9 408.7Q890.5 422.8 884 441zM884 441Q903.6 428.9 917.8 410.9Q898.3 423 884 441zM884 441Q903.5 436.1 919.6 423.9Q900.1 428.8 884 441z" fill="var(--gi)"/><g transform="translate(500 448) scale(0.98)"><path d="M-30-84H30L27-10H5L0-60-5-10H-27z" fill="var(--go)" stroke="var(--gi)" stroke-width="5" stroke-linejoin="round"/><path d="M-32-12h30v12h-38c0-7 3-11 8-12zM2-12h30c5 1 8 5 8 12H2z" fill="var(--gi)"/><path d="M-36-80L-40-150Q-38-168-16-172H16Q38-168 40-150L36-80z" fill="var(--go)" stroke="var(--gi)" stroke-width="5" stroke-linejoin="round"/><path d="M-39-128H39l0-10H-40z" fill="var(--gw)" stroke="var(--gi)" stroke-width="3" stroke-linejoin="round"/><path d="M0-172V-82" fill="none" stroke="var(--gi)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M-38-152Q-54-126-50-98" fill="none" stroke="var(--gi)" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/><path d="M-38-152Q-54-126-50-98" fill="none" stroke="var(--go)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><path d="M-58-110h15" fill="none" stroke="var(--gw)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-50" cy="-88" r="9" fill="var(--gm)" stroke="var(--gi)" stroke-width="4" stroke-linejoin="round"/><path d="M10-140h40v50h-40z" fill="var(--gw)" stroke="var(--gi)" stroke-width="4" stroke-linejoin="round"/><path d="M23-145h14v9h-14z" fill="var(--gi)"/><path d="M18-124h24M18-114h24M18-104h15" fill="none" stroke="var(--gi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M38-154Q66-128 58-108L42-100" fill="none" stroke="var(--gi)" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/><path d="M38-154Q66-128 58-108L42-100" fill="none" stroke="var(--go)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><circle cx="37" cy="-98" r="9" fill="var(--gm)" stroke="var(--gi)" stroke-width="4" stroke-linejoin="round"/><path d="M-26.5 -120Q-18.9 -118.2 -11.2 -120Q-18.9 -121.8 -26.5 -120zM-29.1 -111Q-21.3 -109.2 -13.5 -111Q-21.3 -112.8 -29.1 -111zM-26.2 -102Q-17.6 -100.2 -9 -102Q-17.6 -103.8 -26.2 -102zM-28.8 -93Q-22.3 -91.2 -15.8 -93Q-22.3 -94.8 -28.8 -93z" fill="var(--gi)"/><path d="M-11-186h22v18h-22z" fill="var(--gm)" stroke="var(--gi)" stroke-width="4" stroke-linejoin="round"/><path d="M-21-222h42v20q0 24-21 24t-21-24z" fill="var(--gm)" stroke="var(--gi)" stroke-width="4.5" stroke-linejoin="round"/><path d="M-11-205h7v5h-7zM5-205h7v5H5z" fill="var(--gi)"/><path d="M-8-191q8 5 16 0" fill="none" stroke="var(--gi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-24-217L-26-240Q0-254 26-240L24-217z" fill="var(--go)" stroke="var(--gi)" stroke-width="5" stroke-linejoin="round"/><path d="M-29-222Q0-230 29-222L33-211Q0-219-33-211z" fill="var(--go)" stroke="var(--gi)" stroke-width="4.5" stroke-linejoin="round"/><path d="M-6-240h12v9l-6 5-6-5z" fill="var(--gp)" stroke="var(--gi)" stroke-width="2.6" stroke-linejoin="round"/></g></svg></div>
   </div>
-  <div class="gate-card" id="gate-form-card">
-    <div class="gate-card-head">
-      <div class="gate-logo"><img src="CAT-SERTAO-SEM-FUNDO.png" alt="Brasão do CAT Sertão"></div>
-      <div class="gate-org">Corpo de Bombeiros Militar de PE</div>
-      <div class="gate-title">CAT Sertão</div>
+  <div class="in">
+    <div class="u-hidden" id="gate-loading-card">
+      <div class="gate-loading-body"><span class="gate-spinner" aria-hidden="true"></span><p>Verificando credenciais…</p></div>
     </div>
-    <form id="gate-form" class="gate-form" autocomplete="off">
-      <p class="gate-hint">Acesso restrito ao efetivo.<br>Informe suas credenciais para continuar.</p>
-      <label class="field" for="gate-user">Usuário
-        <input id="gate-user" type="text" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next" placeholder="Digite o usuário">
-      </label>
-      <label class="field" for="gate-pass">Senha
-        <input id="gate-pass" type="password" autocomplete="current-password" enterkeyhint="go" placeholder="Digite a senha">
-      </label>
-      <p id="gate-error" class="field-error u-hidden" role="alert"></p>
-      <button type="submit" class="btn-red" id="gate-submit">
-        <span class="btn-spinner u-hidden" id="gate-spinner" aria-hidden="true"></span>
-        <span id="gate-submit-label">Entrar</span>
-      </button>
-      <p class="gate-footnote">Uso interno · CBMPE</p>
-    </form>
-    <div class="gate-public">
-      <p class="gate-public-hint">Acesso público, sem necessidade de login:</p>
-      <a id="gate-nav-rti" href="#" target="cat-ferramenta" class="btn-outline-navy gate-public-link">Ver o MOCI ↗</a>
-      <a id="gate-nav-triagem" href="#" target="cat-ferramenta" class="btn-outline-navy gate-public-link">Fazer Triagem de Riscos ↗</a>
-      <a href="sistemas-preventivos.html" target="cat-ferramenta" class="btn-outline-navy gate-public-link">Triagem de Sistemas Preventivos ↗</a>
-      <a href="save.html" target="cat-ferramenta" class="btn-outline-navy gate-public-link">Triagem SAVE (Veículos Elétricos) ↗</a>
-      <p id="gate-public-offline-hint" class="gate-public-hint u-hidden">Esses links também exigem conexão com a internet.</p>
+    <div id="gate-form-card">
+      <h2>Entrar no portal</h2>
+      <form id="gate-form" class="gate-form" autocomplete="off">
+        <label for="gate-user">Usuário
+          <input id="gate-user" type="text" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="next">
+        </label>
+        <label for="gate-pass">Senha
+          <input id="gate-pass" type="password" autocomplete="current-password" enterkeyhint="go">
+        </label>
+        <p class="dica">Acesso restrito ao efetivo do CAT Sertão. É vedada a divulgação a pessoas externas à corporação.</p>
+        <p id="gate-error" class="field-error u-hidden" role="alert"></p>
+        <button type="submit" class="btn-red" id="gate-submit">
+          <span class="btn-spinner u-hidden" id="gate-spinner" aria-hidden="true"></span>
+          <span id="gate-submit-label">Entrar</span>
+        </button>
+      </form>
+      <h2 style="margin-top:40px;">Ferramentas sem login</h2>
+      <ul class="ls">
+        <li><a class="it" id="gate-nav-rti" href="#" target="cat-ferramenta"><b>MOCI</b><span>Mapa de ocupações contra incêndio</span></a></li>
+        <li><a class="it" id="gate-nav-triagem" href="#" target="cat-ferramenta"><b>Triagem de riscos</b><span>Classifica o risco da atividade</span></a></li>
+        <li><a class="it" href="sistemas-preventivos.html" target="cat-ferramenta"><b>Sistemas preventivos</b><span>Indica os sistemas exigidos pelo COSCIP-PE</span></a></li>
+        <li><a class="it" href="save.html" target="cat-ferramenta"><b>SAVE</b><span>Triagem para recarga de veículos elétricos</span></a></li>
+      </ul>
+      <p id="gate-public-offline-hint" class="note u-hidden">Esses links também exigem conexão com a internet.</p>
     </div>
   </div>
 </div>
 
-<div id="app" class="u-hidden" style="min-height:100vh; display:flex; flex-direction:column;">
+<div id="app" class="u-hidden">
+  <div class="band"></div>
+  <header class="top on-navy"><div class="w">
+    <img src="CAT-SERTAO-SEM-FUNDO.png" alt="Brasão do CAT Sertão">
+    <div><div class="os">CAT Sertão</div><small><span class="dot" id="session-dot"></span><span id="session-login">—</span>, <span id="session-perfil">—</span><span id="session-offline-suffix" class="u-hidden">, não validado</span></small></div>
+    <nav aria-label="Seções"><a href="#satecs">Unidades</a><a href="#ferramentas">Ferramentas</a><a href="#termo-section" id="nav-termo" class="u-hidden">Termos</a><a href="#atendimento">Assistente</a><a href="#documentos">Documentos</a></nav>
+    <button id="logout-btn" type="button" class="btn-logout">Sair</button>
+  </div></header>
 
-  <div style="height:5px; background:linear-gradient(90deg,#C1121F 0 33%,#E8B302 33% 66%,#1B2A5B 66% 100%);"></div>
+  <!-- Modo offline (sessão salva localmente, mas não confirmada com o
+       servidor agora): no fluxo do documento, não position:fixed, pra não
+       comer altura de tela no celular. -->
+  <div class="strip net u-hidden" id="banner-offline"><div class="w"><span><b>Sem internet.</b> Sessão não validada. A busca de unidades continua funcionando.</span></div></div>
+  <div class="strip u-hidden" id="termo-alerta"><div class="w"><span id="termo-alerta-texto"></span><a class="lk" href="#termo-section">Ver termos</a></div></div>
 
-  <header class="top pad-x">
-    <div class="top-inner wrap">
-      <div class="top-logo"><img src="CAT-SERTAO-SEM-FUNDO.png" alt="Brasão do CAT Sertão"></div>
-      <div style="min-width:0;">
-        <div class="top-org">Corpo de Bombeiros Militar de Pernambuco</div>
-        <h1 class="top-title">Centro de Atividades Técnicas do Sertão</h1>
-        <div class="top-sub">CAT Sertão</div>
-      </div>
-      <div class="top-actions">
-        <span class="badge-live"><span class="dot" id="session-dot"></span><span id="session-login">—</span> · <span id="session-perfil">—</span><span id="session-offline-suffix" class="u-hidden"> · não validado</span></span>
-        <button id="logout-btn" type="button" class="btn-logout">Sair</button>
+  <main>
+  <section class="field" id="satecs"><div class="w find" id="satec-find">
+    <h1>Qual unidade atende o município?</h1>
+    <div class="sbox"><label for="satec-search">Município, SATEC ou cidade-sede</label>
+      <input id="satec-search" type="search" enterkeyhint="search" autocomplete="off" autocapitalize="words" autocorrect="off" placeholder="Ex.: Cabrobó, Buíque, Exu">
+      <ul class="sug u-hidden" id="satec-sugestoes"></ul></div>
+    <div id="satec-grid" aria-live="polite"></div>
+    <div class="map"><div style="position:relative"><svg viewBox="0 0 1000 468" role="img" aria-label="Mapa dos 65 municípios do CAT Sertão, coloridos pela SATEC que atende cada um"><g id="mapa-g"></g></svg><div id="mapa-rotulos"></div></div>
+      <p class="cap">Toque num município do mapa para ver a unidade. Todos os telefones atendem somente por WhatsApp.</p></div>
+  </div></section>
+
+  <section id="ferramentas"><div class="w">
+    <div class="hdr"><div><h2>Ferramentas de trabalho</h2><p>Abrem em outra aba e funcionam também sem login.</p></div></div>
+    <div class="tools">
+        <a class="it" id="nav-rti" href="#" target="cat-ferramenta"><svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><path fill="var(--s4)" d="M5 14l13-6 16 6 13-6v32l-13 6-16-6-13 6z"/><path fill="none" d="M18 8v32M34 14v32"/><path fill="var(--red)" d="M26 34c-6-8-9-11-9-16a9 9 0 0118 0c0 5-3 8-9 16z"/></svg><b class="os">MOCI</b><span>Mapa de ocupações contra incêndio</span></a>
+        <a class="it" id="nav-triagem" href="#" target="cat-ferramenta"><svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><path fill="#e8b302" d="M26 6l22 38H4z"/><path fill="none" d="M26 20v11M26 37v.5"/></svg><b class="os">Triagem de riscos</b><span>Classifica o risco da atividade</span></a>
+        <a class="it" href="sistemas-preventivos.html" target="cat-ferramenta"><svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><path fill="none" d="M24 13h-8c-5 0-7 4-7 10M28 8h8"/><path fill="var(--red)" d="M17 46V22c0-5 3-7 9-7s9 2 9 7v24z"/><path fill="var(--iw)" d="M21 27h10v9H21z"/><path fill="none" d="M26 15V8"/></svg><b class="os">Sistemas preventivos</b><span>Indica os sistemas exigidos pelo COSCIP-PE</span></a>
+        <a class="it" href="save.html" target="cat-ferramenta"><svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><path fill="var(--s3)" d="M8 46V9h22v37z"/><path fill="#e8b302" d="M20 14l-7 13h6l-2 11 8-14h-6z"/><path fill="none" d="M30 26h5v11c0 5 8 5 8 0V20l-6-6M4 46h30"/></svg><b class="os">SAVE</b><span>Triagem para recarga de veículos elétricos</span></a>
+    </div>
+  </div></section>
+
+  <section id="termo-section" class="u-hidden" style="padding-top:0;"><div class="w">
+    <div class="hdr"><div><h2>Termo de Compromisso</h2><p>O que vence primeiro aparece primeiro. Cada consulta fica registrada no LOG de auditoria.</p></div>
+      <div class="act"><button id="termo-refresh" type="button" class="btn-ghost">Atualizar</button><a id="termo-form-link" class="btn-red" href="https://sternplatypus-n8n.cloudfy.live/form/termo-de-compromisso" target="_blank" rel="noopener">Preencher termo</a></div></div>
+    <div class="fil u-hidden" id="termo-filtros"></div>
+    <div class="fil2">
+      <input id="termo-search" type="search" enterkeyhint="search" aria-label="Buscar termo" placeholder="Buscar por nome, unidade, status…">
+      <span id="termo-count" class="conta"></span>
+    </div>
+    <p id="termo-status" class="table-status" aria-live="polite"></p>
+    <ul id="termo-table" class="rows u-hidden"></ul>
+    <!-- A ordem (mais perto de vencer primeiro) é aplicada uma vez, ao
+         carregar (ver ordenarTermoPorVencimento). -->
+    <div class="pag u-hidden" id="termo-pagination">
+      <label class="fil2" style="margin:0;gap:0;">Por página:
+        <select id="termo-per-page"><option value="3">3</option><option value="5">5</option><option value="10">10</option></select>
+      </label>
+      <div>
+        <button type="button" id="termo-pag-anterior" class="btn-ghost">Anterior</button>
+        <span id="termo-pag-info" aria-live="polite"></span>
+        <button type="button" id="termo-pag-proxima" class="btn-ghost">Próxima</button>
       </div>
     </div>
-  </header>
-
-  <button id="btn-scroll-top" class="btn-float top" type="button" title="Voltar ao menu" aria-label="Voltar ao menu">
-    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
-  </button>
-
-  <div class="site-shell wrap pad-x">
-    <nav class="site-sidebar" aria-label="Navegação do site">
-      <button type="button" id="site-nav-toggle" class="site-nav-toggle" aria-expanded="false" aria-controls="site-sidebar-list">
-        <span>☰ Menu</span><span class="site-nav-toggle-caret">▾</span>
-      </button>
-      <!-- Itens gerados por CatAuth.montarSidebarItens() -- ver common.js. -->
-      <div class="site-sidebar-list" id="site-sidebar-list">
-      </div>
-    </nav>
-
-    <div class="site-content">
-      <div class="banner-warn">
-        <div class="banner-warn-inner">
-          <span class="sq"></span>
-          <span><strong>Acesso restrito.</strong> Site autorizado exclusivamente para uso interno do efetivo do CAT Sertão — CBMPE. É vedada a divulgação a pessoas externas à corporação.</span>
-        </div>
-      </div>
-
-      <!-- Modo offline (sessão salva localmente, mas não confirmada com o
-           servidor agora) -- no fluxo do documento, não position:fixed: uma
-           faixa fixa come altura de viewport no celular, exatamente onde
-           esse modo é mais provável de ser usado. -->
-      <div class="banner-warn u-hidden" id="banner-offline">
-        <div class="banner-warn-inner">
-          <span class="sq"></span>
-          <span>Offline — sessão não validada. Alguns recursos indisponíveis.</span>
-        </div>
-      </div>
-
-      <main class="content">
-
-    <section class="section" id="atendimento">
-      <div class="eyebrow"><span>Atendimento</span><span class="rule"></span></div>
-      <h2>Assistente Virtual</h2>
-      <p class="lead">Tire dúvidas sobre procedimentos técnicos, vistorias e serviços do CAT Sertão. Toque no botão abaixo para conversar com o assistente automático — disponível a qualquer hora.</p>
-      <button type="button" class="btn-red" id="atendimento-abrir-chat" style="width:auto; padding:12px 22px; margin-bottom:16px;">💬 Abrir assistente virtual</button>
-      <div class="chat-box u-hidden" id="chat-box">
-        <iframe id="chat-frame" title="Assistente Virtual CAT Sertão"></iframe>
-      </div>
-    </section>
-
-    <section class="section" id="documentos">
-      <div class="eyebrow"><span>Recursos</span><span class="rule"></span></div>
-      <h2>Documentos e formulários</h2>
-      <p class="lead">Requerimentos, termos, formulários e legislação técnica oficiais. Os arquivos são mantidos no site do CBMPE e abrem em nova aba.</p>
-      <div class="cards-grid">
-        <a id="doc-card-termos" class="doc-card" href="https://www.bombeiros.pe.gov.br/index.php/documentos-para-baixar/termos-e-requerimentos" target="_blank" rel="noopener">
-          <span class="doc-kind">LINK</span>
-          <span style="display:flex; flex-direction:column; gap:3px; min-width:0;">
-            <span class="doc-title">Termos e Requerimentos</span>
-            <span class="doc-desc">Requerimentos, termos e formulários oficiais para abertura e andamento de processos.</span>
-          </span>
-          <span class="doc-arrow">›</span>
-        </a>
-        <a id="doc-card-legislacoes" class="doc-card" href="https://www.bombeiros.pe.gov.br/index.php/documentos-para-baixar/legislacoes-tecnicas" target="_blank" rel="noopener">
-          <span class="doc-kind">LINK</span>
-          <span style="display:flex; flex-direction:column; gap:3px; min-width:0;">
-            <span class="doc-title">Legislações Técnicas</span>
-            <span class="doc-desc">Decretos, portarias e normas técnicas aplicáveis às atividades do CAT.</span>
-          </span>
-          <span class="doc-arrow">›</span>
-        </a>
-      </div>
-    </section>
-
-    <section class="section u-hidden" id="termo-section">
-      <div class="eyebrow"><span>Conformidade</span><span class="rule"></span></div>
-      <h2>Termo de Compromisso</h2>
-      <p class="lead">Preencha o termo de compromisso técnico pelo formulário oficial. A tabela de controle com os termos já registrados abaixo é visível apenas para Admin Master e Admin, e cada consulta é registrada no LOG de auditoria.</p>
-
-      <a id="termo-form-link" class="btn-outline-navy" href="https://sternplatypus-n8n.cloudfy.live/form/termo-de-compromisso" target="_blank" rel="noopener">Preencher Termo de Compromisso ↗</a>
-
-      <div class="termo-panel">
-        <div class="cat-filter-row">
-          <input id="termo-search" type="search" enterkeyhint="search" placeholder="Buscar por nome, unidade, status…">
-          <span id="termo-count" class="count-badge"></span>
-          <button id="termo-refresh" type="button" class="btn-ghost">Atualizar</button>
-        </div>
-        <!-- tabindex+role+aria-label (L3 da auditoria): região com rolagem
-             horizontal própria (.table-wrap, overflow-x:auto em style.css)
-             precisa ser focável pra o teclado alcançar o conteúdo fora da
-             tela -- WCAG 2.1.1. -->
-        <div class="table-wrap" tabindex="0" role="region" aria-label="Tabela do Termo de Compromisso">
-          <p id="termo-status" class="table-status" aria-live="polite"></p>
-          <table id="termo-table" class="termo-table u-hidden"></table>
-        </div>
-        <!-- Ordenação (mais próximo de vencer primeiro) acontece uma vez ao
-             carregar (ver ordenarTermoPorVencimento em index.html); aqui só
-             o controle de quantos registros por página e a navegação. -->
-        <div class="cat-filter-row cat-pagination u-hidden" id="termo-pagination">
-          <label class="cat-per-page-label">
-            Por página:
-            <select id="termo-per-page">
-              <option value="3">3</option>
-              <option value="5">5</option>
-              <option value="10">10</option>
-            </select>
-          </label>
-          <div class="cat-pager">
-            <button type="button" id="termo-pag-anterior" class="btn-ghost">‹ Anterior</button>
-            <span id="termo-pag-info" aria-live="polite"></span>
-            <button type="button" id="termo-pag-proxima" class="btn-ghost">Próxima ›</button>
-          </div>
-        </div>
-      </div>
 
       <div id="termo-modal-overlay" class="modal-overlay u-hidden">
         <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="termo-modal-title">
@@ -215,45 +138,46 @@
           </form>
         </div>
       </div>
-    </section>
+  </div></section>
 
-    <section class="section" id="satecs">
-      <div class="eyebrow"><span>Onde nos encontrar</span><span class="rule"></span></div>
-      <h2 style="margin-bottom:4px;">SATECs e Postos de Atendimento</h2>
-      <div class="region-row">
-        <span class="chip-navy">Região · CAT Sertão</span>
-        <span class="chip-warn">Todos os telefones atendem somente por WhatsApp</span>
-      </div>
+  <section class="navy on-navy" id="atendimento"><div class="w chat">
+    <div><h2>Assistente virtual</h2><p>Tire dúvidas sobre procedimentos técnicos, vistorias e serviços do CAT Sertão, a qualquer hora.</p>
+      <button type="button" class="btn-red" id="atendimento-abrir-chat">Abrir assistente virtual</button></div>
+    <div class="chat-box u-hidden" id="chat-box"><iframe id="chat-frame" title="Assistente Virtual CAT Sertão"></iframe></div>
+  </div></section>
 
-      <div style="margin-bottom:20px;">
-        <div class="cat-filter-row">
-          <input id="satec-search" type="search" enterkeyhint="search" autocapitalize="words" autocorrect="off" placeholder="Digite seu município (ex: Cabrobó, Buíque, Exu)…">
-          <span id="satec-count" class="count-badge"></span>
-        </div>
-        <div class="filter-hint">Busque pelo nome do município para descobrir qual SATEC o atende. Também é possível buscar por cidade-sede, SATEC ou responsável.</div>
-      </div>
+  <section id="documentos"><div class="w two">
+    <div><h2>Documentos e formulários</h2>
+      <ul class="ls">
+        <li><a id="doc-card-termos" class="it" href="https://www.bombeiros.pe.gov.br/index.php/documentos-para-baixar/termos-e-requerimentos" target="_blank" rel="noopener"><b>Termos e Requerimentos</b><span>Formulários oficiais para abrir e acompanhar processos</span></a></li>
+        <li><a id="doc-card-legislacoes" class="it" href="https://www.bombeiros.pe.gov.br/index.php/documentos-para-baixar/legislacoes-tecnicas" target="_blank" rel="noopener"><b>Legislações Técnicas</b><span>Decretos, portarias e normas aplicáveis às atividades do CAT</span></a></li>
+      </ul></div>
+    <!-- Mesmos ids usados por CatAuth.aplicarPerfil() (common.js). Página nova
+         na lista SIDEBAR_ITEMS de common.js precisa entrar aqui também. -->
+    <div><h2 id="admin-titulo">Sua conta</h2>
+      <ul class="ls">
+          <li><a class="it u-hidden" id="nav-eventos" href="eventos.html" target="cat-admin"><b>Controle de Eventos</b><span>Eventos acompanhados pelo CAT</span></a></li>
+          <li><a class="it u-hidden" id="nav-usuarios" href="usuarios.html" target="cat-admin"><b>Usuários</b><span>Contas e perfis de acesso</span></a></li>
+          <li><a class="it u-hidden" id="nav-log" href="log.html" target="cat-admin"><b>LOG</b><span>Registro de acessos e alterações</span></a></li>
+          <li><a class="it u-hidden" id="nav-hermes" href="hermes.html" target="cat-admin"><b>Arquivos Pessoais</b><span>Painel só do administrador geral</span></a></li>
+          <li><a class="it" href="conta.html" target="cat-admin"><b>Minha Conta</b><span>Seus dados e troca de senha</span></a></li>
+      </ul></div>
+  </div></section>
+  </main>
 
-      <div id="satec-grid" class="satec-grid"></div>
-      <div id="satec-empty" class="empty-state u-hidden"></div>
-    </section>
+  <div class="faixa-w"><svg class="gv faixa" viewBox="0 -66 1300 238" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M-20 153C11.5 145 25 82 43 52L85 48L225 51L260 54C274 88 295 143 330 153z" fill="var(--gm)" stroke="var(--gi)" stroke-width="5" stroke-linejoin="round"/><path d="M51 62.4Q35.1 88.6 24.1 117.1Q40 90.9 51 62.4zM67.9 61.8Q49.9 99.6 37 139.4Q54.9 101.6 67.9 61.8zM84.8 62.5Q72.9 90.3 66.1 119.7Q78 92 84.8 62.5zM101.8 62.1Q93.9 82.6 91.2 104.5Q99.1 83.9 101.8 62.1zM118.7 63.8Q110.9 94.2 108.4 125.5Q116.2 95.1 118.7 63.8zM135.6 60.8Q131.3 80.3 132.4 100.2Q136.7 80.7 135.6 60.8zM152.5 63.9Q149.8 81.9 152.5 100Q155.2 81.9 152.5 63.9zM169.4 59.3Q169.4 94.1 174.8 128.5Q174.8 93.7 169.4 59.3zM186.3 64.8Q190.1 103.9 199.1 142.2Q195.4 103 186.3 64.8zM203.2 62.7Q208.4 95.3 218.9 126.6Q213.7 94 203.2 62.7zM220.2 59.1Q224.4 81.9 233.8 103.2Q229.6 80.3 220.2 59.1zM237.1 59.4Q246.4 91 260.8 120.7Q251.5 89.1 237.1 59.4zM254 60.5Q262.1 83.8 275.1 104.7Q267 81.4 254 60.5z" fill="var(--gi)"/><path d="M560 153C597.4 145 616.8 92 634.8 62L675.6 58L798 61L832 64C846 98 866 143 900 153z" fill="var(--gm)" stroke="var(--gi)" stroke-width="5" stroke-linejoin="round"/><path d="M642.8 71.8Q632.4 86.4 626.8 103.5Q637.2 88.9 642.8 71.8zM659.5 74.1Q647.1 96.5 639.8 121.1Q652.1 98.6 659.5 74.1zM676.1 72.8Q665.4 97.8 659.8 124.4Q670.5 99.5 676.1 72.8zM692.8 73Q684.4 97.7 681.3 123.6Q689.7 98.9 692.8 73zM709.4 70.7Q703.4 95.9 702.8 121.8Q708.8 96.6 709.4 70.7zM726.1 75Q721.8 109.8 722.9 144.9Q727.2 110.1 726.1 75zM742.7 73.2Q741.5 105.8 745.6 138.2Q746.9 105.6 742.7 73.2zM759.4 70.4Q759.6 93.4 765.3 115.7Q765 92.7 759.4 70.4zM776 69.4Q778.2 92.6 785.6 114.6Q783.5 91.5 776 69.4zM792.7 71.4Q799.8 104 812.1 135Q805 102.4 792.7 71.4zM809.3 71.3Q820 105.9 835.6 138.4Q825 103.9 809.3 71.3zM826 74.1Q840.7 109.8 860.3 143.2Q845.6 107.4 826 74.1z" fill="var(--gi)"/><path d="M960 153C989.6 145 1001.2 76 1019.2 46L1063.6 42L1211.6 45L1248.6 48C1262.6 82 1289.3 143 1330 153z" fill="var(--gm)" stroke="var(--gi)" stroke-width="5" stroke-linejoin="round"/><path d="M1027.2 54.3Q1015.8 71.9 1009.2 91.9Q1020.7 74.2 1027.2 54.3zM1043.8 55.8Q1024.8 95.6 1010.8 137.3Q1029.8 97.6 1043.8 55.8zM1060.3 55.4Q1043.7 97.3 1032.2 140.8Q1048.9 98.9 1060.3 55.4zM1076.9 56.8Q1069 75.4 1066.3 95.5Q1074.2 76.8 1076.9 56.8zM1093.5 54.6Q1083.9 92.2 1079.7 130.7Q1089.2 93.2 1093.5 54.6zM1110 55Q1105.1 75.3 1105.4 96.2Q1110.4 75.9 1110 55zM1126.6 57.5Q1122.4 98.7 1123.5 140Q1127.8 98.9 1126.6 57.5zM1143.2 54.5Q1141.3 76.2 1144.8 97.7Q1146.7 76 1143.2 54.5zM1159.8 53.4Q1159.4 75.4 1164.4 96.9Q1164.8 74.8 1159.8 53.4zM1176.3 54.1Q1180.7 93.3 1190.3 131.7Q1186 92.4 1176.3 54.1zM1192.9 55.7Q1198.6 88.4 1209.5 119.8Q1203.8 87.1 1192.9 55.7zM1209.5 57.4Q1214.7 80.3 1224.9 101.4Q1219.7 78.5 1209.5 57.4zM1226 56.9Q1232.4 78.7 1243.8 98.4Q1237.4 76.6 1226 56.9zM1242.6 55.5Q1250.5 77.8 1263.2 97.7Q1255.3 75.4 1242.6 55.5z" fill="var(--gi)"/><path d="M420 150v-84l46-38 46 38v84z" fill="var(--gw)" stroke="var(--gi)" stroke-width="5" stroke-linejoin="round"/><path d="M512 150v-150l22-30 22 30v150z" fill="var(--gw)" stroke="var(--gi)" stroke-width="5" stroke-linejoin="round"/><path d="M534 -30v-30m-10 11h20M466 28v-22m-8 8h16" fill="none" stroke="var(--gy2)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M454 150v-34a12 12 0 0124 0v34zM525 44v-18a9 9 0 0118 0v18zM527 150v-26h14v26z" fill="var(--gi)"/><circle cx="466" cy="78" r="10" fill="var(--ga)" stroke="var(--gi)" stroke-width="4" stroke-linejoin="round"/><path d="M518 62Q528.3 63.6 538.6 62Q528.3 60.4 518 62zM518 75Q528.6 76.6 539.2 75Q528.6 73.4 518 75zM518 88Q532.8 89.6 547.7 88Q532.8 86.4 518 88zM518 101Q531.8 102.6 545.6 101Q531.8 99.4 518 101zM518 114Q528.8 115.6 539.6 114Q528.8 112.4 518 114z" fill="var(--gi)"/><path d="M513 54h42M424 100h84" fill="none" stroke="var(--gi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M350 150V102H367.4V90H394.6V102H412V150z" fill="var(--gw)" stroke="var(--gi)" stroke-width="4.5" stroke-linejoin="round"/><path d="M374.8 150v-25h12.4v25z" fill="var(--gi)"/><path d="M358.1 135.6v-11.5h9.3v11.5z" fill="var(--gi)"/><path d="M394.6 135.6v-11.5h9.3v11.5z" fill="var(--gi)"/><path d="M355 114.5h52" fill="none" stroke="var(--gi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M562 150V100H628V150z" fill="var(--gw)" stroke="var(--gi)" stroke-width="4.5" stroke-linejoin="round"/><path d="M588.4 150v-26h13.2v26z" fill="var(--gi)"/><path d="M570.6 135v-12h9.9v12z" fill="var(--gi)"/><path d="M609.5 135v-12h9.9v12z" fill="var(--gi)"/><path d="M567 113h56" fill="none" stroke="var(--gi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M850 150V100Q866.5 100 869.8 88Q883 76 896.2 88Q899.5 100 916 100V150z" fill="var(--gw)" stroke="var(--gi)" stroke-width="4.5" stroke-linejoin="round"/><path d="M876.4 150v-26h13.2v26z" fill="var(--gi)"/><path d="M858.6 135v-12h9.9v12z" fill="var(--gi)"/><path d="M897.5 135v-12h9.9v12z" fill="var(--gi)"/><path d="M855 113h56" fill="none" stroke="var(--gi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M1130 150V102H1147.9V90H1176.1V102H1194V150z" fill="var(--gw)" stroke="var(--gi)" stroke-width="4.5" stroke-linejoin="round"/><path d="M1155.6 150v-25h12.8v25z" fill="var(--gi)"/><path d="M1138.3 135.6v-11.5h9.6v11.5z" fill="var(--gi)"/><path d="M1176.1 135.6v-11.5h9.6v11.5z" fill="var(--gi)"/><path d="M1135 114.5h54" fill="none" stroke="var(--gi)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M-10 150Q27.7 147.1 65.4 149.6Q102.5 151.4 139.6 148.4Q179.4 147.1 219.1 149Q254.6 148.3 290 149.2Q311.5 145.9 333 150.3Q357.8 151 382.7 149.5Q411.8 154.6 440.8 149.9Q472.3 153.7 503.8 148.7Q526.9 154.1 550 151.3Q575 146.9 600 151Q638.8 147 677.6 151.8Q715.2 151 752.9 149.7Q774.9 145.4 797 151.9Q821.8 152 846.6 149Q883 151 919.5 149.2Q943 152.2 966.5 148.3Q991.1 150.6 1015.7 151.4Q1047.9 147.8 1080.2 151.7Q1104.3 145.2 1128.4 149.1Q1157.3 145.6 1186.2 148.7Q1213.6 150.7 1241 148.5Q1268.2 153.9 1295.5 151.9Q1302.7 151.9 1310 150.3V172H-10z" fill="var(--gi)"/><path d="M-23 163Q-8.6 164.4 5.3 160.1Q-9.2 158.7 -23 163zM51.5 163Q95.4 164.1 139.1 160.1Q95.2 159.1 51.5 163zM175.3 163Q211.7 165.5 248.1 161.9Q211.6 159.5 175.3 163zM265.5 163Q295.9 166.6 326.5 164.4Q296.1 160.9 265.5 163zM374.4 163Q409.8 166.8 445.4 164.8Q410 161 374.4 163zM475.6 163Q510.4 167 545.4 165.4Q510.6 161.4 475.6 163zM578.6 163Q616.9 166.5 655.2 165.2Q617 161.7 578.6 163zM698 163Q723.2 165.7 748.4 163.5Q723.2 160.8 698 163zM766.1 163Q799.5 167.3 833.1 166Q799.7 161.7 766.1 163zM880.6 163Q905.9 166.1 931.4 164.4Q906.1 161.3 880.6 163zM965.7 163Q1005.6 164.4 1045.3 160.5Q1005.4 159.1 965.7 163zM1060.7 163Q1093 164.9 1125.2 162.9Q1092.9 161 1060.7 163zM1171.3 163Q1200.2 166.2 1229.1 163.7Q1200.3 160.5 1171.3 163zM1254.9 163Q1268.4 164.9 1281.6 161.8Q1268.2 159.9 1254.9 163zM1304.9 163Q1323.2 166.7 1341.8 165.4Q1323.5 161.7 1304.9 163z" fill="var(--bg)"/><path d="M250 158V40" fill="none" stroke="var(--gi)" stroke-width="23.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 117.9H218.8Q210.4 117.9 210.4 108.3V66" fill="none" stroke="var(--gi)" stroke-width="23.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 101.4H275.2Q284.8 101.4 284.8 91.8V51.8" fill="none" stroke="var(--gi)" stroke-width="23.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 158V40" fill="none" stroke="var(--gg)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 117.9H218.8Q210.4 117.9 210.4 108.3V66" fill="none" stroke="var(--gg)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 101.4H275.2Q284.8 101.4 284.8 91.8V51.8" fill="none" stroke="var(--gg)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M239.2 40l-5.4 -3.6M260.8 40l5.4 -3.6M239.2 52.6l-5.4 -3.6M260.8 52.6l5.4 -3.6M239.2 65.2l-5.4 -3.6M260.8 65.2l5.4 -3.6M239.2 77.8l-5.4 -3.6M260.8 77.8l5.4 -3.6M239.2 90.4l-5.4 -3.6M260.8 90.4l5.4 -3.6M239.2 103l-5.4 -3.6M260.8 103l5.4 -3.6M239.2 115.6l-5.4 -3.6M260.8 115.6l5.4 -3.6M239.2 128.2l-5.4 -3.6M260.8 128.2l5.4 -3.6M239.2 140.8l-5.4 -3.6M260.8 140.8l5.4 -3.6M199.6 66l-5.4 -3.6M221.2 66l5.4 -3.6M199.6 78.6l-5.4 -3.6M221.2 78.6l5.4 -3.6M199.6 91.2l-5.4 -3.6M221.2 91.2l5.4 -3.6M199.6 103.8l-5.4 -3.6M221.2 103.8l5.4 -3.6M274 51.8l-5.4 -3.6M295.6 51.8l5.4 -3.6M274 64.4l-5.4 -3.6M295.6 64.4l5.4 -3.6M274 77l-5.4 -3.6M295.6 77l5.4 -3.6M274 89.6l-5.4 -3.6M295.6 89.6l5.4 -3.6" fill="none" stroke="var(--gi)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M245.8 45.1Q244.5 53.1 245.8 61.1Q247.1 53.1 245.8 45.1zM245.8 65.7Q244.5 72.8 245.8 80Q247.1 72.8 245.8 65.7zM245.8 84.1Q244.5 94.9 245.8 105.7Q247.1 94.9 245.8 84.1zM245.8 110.9Q244.5 122.2 245.8 133.5Q247.1 122.2 245.8 110.9zM245.8 137.4Q244.5 143.7 245.8 150Q247.1 143.7 245.8 137.4zM250.6 39.1Q249.3 48.1 250.6 57Q251.9 48.1 250.6 39.1zM250.6 62.1Q249.3 73.1 250.6 84.2Q251.9 73.1 250.6 62.1zM250.6 88.9Q249.3 100.6 250.6 112.3Q251.9 100.6 250.6 88.9zM250.6 116Q249.3 123 250.6 130Q251.9 123 250.6 116zM250.6 134.1Q249.3 141.8 250.6 149.4Q251.9 141.8 250.6 134.1zM255.4 41.3Q254.1 51.1 255.4 60.8Q256.7 51.1 255.4 41.3zM255.4 65Q254.1 72.9 255.4 80.8Q256.7 72.9 255.4 65zM255.4 85.8Q254.1 97.7 255.4 109.6Q256.7 97.7 255.4 85.8zM255.4 113.7Q254.1 120.1 255.4 126.6Q256.7 120.1 255.4 113.7zM255.4 129.6Q254.1 139.8 255.4 150Q256.7 139.8 255.4 129.6zM206.2 69.6Q204.9 79.1 206.2 88.5Q207.5 79.1 206.2 69.6zM206.2 92.2Q204.9 103 206.2 113.7Q207.5 103 206.2 92.2zM211 65Q209.7 73.8 211 82.5Q212.3 73.8 211 65zM211 85.6Q209.7 96.5 211 107.5Q212.3 96.5 211 85.6zM215.8 65.1Q214.5 71.4 215.8 77.7Q217.1 71.4 215.8 65.1zM215.8 82.2Q214.5 90.8 215.8 99.5Q217.1 90.8 215.8 82.2zM215.8 104Q214.5 109.8 215.8 115.5Q217.1 109.8 215.8 104zM280.6 57.5Q279.3 67.6 280.6 77.7Q281.9 67.6 280.6 57.5zM280.6 81.2Q279.3 90 280.6 98.9Q281.9 90 280.6 81.2zM285.4 49.9Q284.1 58.7 285.4 67.6Q286.7 58.7 285.4 49.9zM285.4 72.3Q284.1 79.3 285.4 86.4Q286.7 79.3 285.4 72.3zM290.2 52.6Q288.9 62.7 290.2 72.9Q291.5 62.7 290.2 52.6zM290.2 77.2Q288.9 86.9 290.2 96.6Q291.5 86.9 290.2 77.2z" fill="var(--gi)"/><circle cx="247" cy="29.8" r="4.5" fill="var(--gr)" stroke="var(--gi)" stroke-width="3" stroke-linejoin="round"/><circle cx="207.4" cy="55.8" r="4.5" fill="var(--gr)" stroke="var(--gi)" stroke-width="3" stroke-linejoin="round"/><circle cx="281.8" cy="41.6" r="4.5" fill="var(--gr)" stroke="var(--gi)" stroke-width="3" stroke-linejoin="round"/><path d="M780 158V62" fill="none" stroke="var(--gi)" stroke-width="19.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M780 125.4H754Q747 125.4 747 117.4V83.1" fill="none" stroke="var(--gi)" stroke-width="19.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M780 111.9H801Q809 111.9 809 103.9V71.6" fill="none" stroke="var(--gi)" stroke-width="19.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M780 158V62" fill="none" stroke="var(--gg)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path d="M780 125.4H754Q747 125.4 747 117.4V83.1" fill="none" stroke="var(--gg)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path d="M780 111.9H801Q809 111.9 809 103.9V71.6" fill="none" stroke="var(--gg)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path d="M771 62l-4.5 -3M789 62l4.5 -3M771 72.5l-4.5 -3M789 72.5l4.5 -3M771 83l-4.5 -3M789 83l4.5 -3M771 93.5l-4.5 -3M789 93.5l4.5 -3M771 104l-4.5 -3M789 104l4.5 -3M771 114.5l-4.5 -3M789 114.5l4.5 -3M771 125l-4.5 -3M789 125l4.5 -3M771 135.5l-4.5 -3M789 135.5l4.5 -3M738 83.1l-4.5 -3M756 83.1l4.5 -3M738 93.6l-4.5 -3M756 93.6l4.5 -3M738 104.1l-4.5 -3M756 104.1l4.5 -3M738 114.6l-4.5 -3M756 114.6l4.5 -3M800 71.6l-4.5 -3M818 71.6l4.5 -3M800 82.1l-4.5 -3M818 82.1l4.5 -3M800 92.6l-4.5 -3M818 92.6l4.5 -3M800 103.1l-4.5 -3M818 103.1l4.5 -3" fill="none" stroke="var(--gi)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M776.5 63.1Q775.5 72.1 776.5 81.1Q777.5 72.1 776.5 63.1zM776.5 85.4Q775.5 90.8 776.5 96.3Q777.5 90.8 776.5 85.4zM776.5 100.6Q775.5 109.2 776.5 117.8Q777.5 109.2 776.5 100.6zM776.5 120.6Q775.5 127.9 776.5 135.1Q777.5 127.9 776.5 120.6zM776.5 138.9Q775.5 144.4 776.5 150Q777.5 144.4 776.5 138.9zM780.5 64.6Q779.5 73.9 780.5 83.3Q781.5 73.9 780.5 64.6zM780.5 87.4Q779.5 97.2 780.5 106.9Q781.5 97.2 780.5 87.4zM780.5 110.3Q779.5 118.6 780.5 126.8Q781.5 118.6 780.5 110.3zM780.5 129.7Q779.5 138.3 780.5 146.9Q781.5 138.3 780.5 129.7zM784.5 65.1Q783.5 73.7 784.5 82.3Q785.5 73.7 784.5 65.1zM784.5 85.2Q783.5 94.7 784.5 104.2Q785.5 94.7 784.5 85.2zM784.5 108.7Q783.5 118.6 784.5 128.5Q785.5 118.6 784.5 108.7zM784.5 132Q783.5 141 784.5 150Q785.5 141 784.5 132zM743.5 88.4Q742.5 97.7 743.5 107Q744.5 97.7 743.5 88.4zM743.5 110.2Q742.5 115.6 743.5 121Q744.5 115.6 743.5 110.2zM747.5 85.5Q746.5 94.4 747.5 103.2Q748.5 94.4 747.5 85.5zM747.5 106.7Q746.5 111.8 747.5 117Q748.5 111.8 747.5 106.7zM751.5 81.6Q750.5 90.6 751.5 99.6Q752.5 90.6 751.5 81.6zM751.5 102.5Q750.5 109.2 751.5 115.8Q752.5 109.2 751.5 102.5zM805.5 70.7Q804.5 76.5 805.5 82.2Q806.5 76.5 805.5 70.7zM805.5 85.7Q804.5 94.4 805.5 103Q806.5 94.4 805.5 85.7zM809.5 75.1Q808.5 84.8 809.5 94.6Q810.5 84.8 809.5 75.1zM809.5 98.1Q808.5 104 809.5 110Q810.5 104 809.5 98.1zM813.5 71.4Q812.5 79 813.5 86.6Q814.5 79 813.5 71.4zM813.5 89.7Q812.5 98.4 813.5 107Q814.5 98.4 813.5 89.7z" fill="var(--gi)"/><circle cx="777.5" cy="53.5" r="3.8" fill="var(--gr)" stroke="var(--gi)" stroke-width="3" stroke-linejoin="round"/><circle cx="744.5" cy="74.6" r="3.8" fill="var(--gr)" stroke="var(--gi)" stroke-width="3" stroke-linejoin="round"/><circle cx="806.5" cy="63.1" r="3.8" fill="var(--gr)" stroke="var(--gi)" stroke-width="3" stroke-linejoin="round"/><path d="M1062 158V32" fill="none" stroke="var(--gi)" stroke-width="24.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M1062 115.2H1029.8Q1021.1 115.2 1021.1 105.2V59.7" fill="none" stroke="var(--gi)" stroke-width="24.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M1062 97.5H1088Q1098 97.5 1098 87.6V44.6" fill="none" stroke="var(--gi)" stroke-width="24.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M1062 158V32" fill="none" stroke="var(--gg)" stroke-width="18.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M1062 115.2H1029.8Q1021.1 115.2 1021.1 105.2V59.7" fill="none" stroke="var(--gg)" stroke-width="18.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M1062 97.5H1088Q1098 97.5 1098 87.6V44.6" fill="none" stroke="var(--gg)" stroke-width="18.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M1050.8 32l-5.6 -3.7M1073.2 32l5.6 -3.7M1050.8 45l-5.6 -3.7M1073.2 45l5.6 -3.7M1050.8 58l-5.6 -3.7M1073.2 58l5.6 -3.7M1050.8 71.1l-5.6 -3.7M1073.2 71.1l5.6 -3.7M1050.8 84.1l-5.6 -3.7M1073.2 84.1l5.6 -3.7M1050.8 97.1l-5.6 -3.7M1073.2 97.1l5.6 -3.7M1050.8 110.1l-5.6 -3.7M1073.2 110.1l5.6 -3.7M1050.8 123.1l-5.6 -3.7M1073.2 123.1l5.6 -3.7M1050.8 136.2l-5.6 -3.7M1073.2 136.2l5.6 -3.7M1009.9 59.7l-5.6 -3.7M1032.2 59.7l5.6 -3.7M1009.9 72.7l-5.6 -3.7M1032.2 72.7l5.6 -3.7M1009.9 85.8l-5.6 -3.7M1032.2 85.8l5.6 -3.7M1009.9 98.8l-5.6 -3.7M1032.2 98.8l5.6 -3.7M1086.8 44.6l-5.6 -3.7M1109.1 44.6l5.6 -3.7M1086.8 57.6l-5.6 -3.7M1109.1 57.6l5.6 -3.7M1086.8 70.6l-5.6 -3.7M1109.1 70.6l5.6 -3.7M1086.8 83.7l-5.6 -3.7M1109.1 83.7l5.6 -3.7" fill="none" stroke="var(--gi)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M1057.7 34.2Q1056.4 45.6 1057.7 57Q1059 45.6 1057.7 34.2zM1057.7 61.5Q1056.4 69.7 1057.7 77.8Q1059 69.7 1057.7 61.5zM1057.7 81.8Q1056.4 93.3 1057.7 104.7Q1059 93.3 1057.7 81.8zM1057.7 110.1Q1056.4 117.5 1057.7 125Q1059 117.5 1057.7 110.1zM1057.7 130.2Q1056.4 140.1 1057.7 150Q1059 140.1 1057.7 130.2zM1062.6 34.6Q1061.3 42 1062.6 49.5Q1063.9 42 1062.6 34.6zM1062.6 53.9Q1061.3 63.2 1062.6 72.5Q1063.9 63.2 1062.6 53.9zM1062.6 77.1Q1061.3 83.5 1062.6 89.9Q1063.9 83.5 1062.6 77.1zM1062.6 95.4Q1061.3 104.8 1062.6 114.2Q1063.9 104.8 1062.6 95.4zM1062.6 118.3Q1061.3 129.5 1062.6 140.6Q1063.9 129.5 1062.6 118.3zM1067.6 33.9Q1066.3 44.4 1067.6 54.9Q1068.9 44.4 1067.6 33.9zM1067.6 58.2Q1066.3 67.7 1067.6 77.2Q1068.9 67.7 1067.6 58.2zM1067.6 81.4Q1066.3 93.5 1067.6 105.6Q1068.9 93.5 1067.6 81.4zM1067.6 111Q1066.3 118.9 1067.6 126.8Q1068.9 118.9 1067.6 111zM1067.6 131Q1066.3 138 1067.6 145Q1068.9 138 1067.6 131zM1016.7 64.2Q1015.4 76 1016.7 87.8Q1018 76 1016.7 64.2zM1016.7 92.1Q1015.4 100.3 1016.7 108.4Q1018 100.3 1016.7 92.1zM1021.7 62.7Q1020.4 74.6 1021.7 86.5Q1023 74.6 1021.7 62.7zM1021.7 90Q1020.4 101 1021.7 112Q1023 101 1021.7 90zM1026.7 59.3Q1025.4 66.9 1026.7 74.5Q1028 66.9 1026.7 59.3zM1026.7 79.3Q1025.4 87.5 1026.7 95.7Q1028 87.5 1026.7 79.3zM1026.7 99.7Q1025.4 106.2 1026.7 112.6Q1028 106.2 1026.7 99.7zM1093.6 48.4Q1092.3 55.4 1093.6 62.4Q1094.9 55.4 1093.6 48.4zM1093.6 66.7Q1092.3 74.5 1093.6 82.2Q1094.9 74.5 1093.6 66.7zM1098.6 46.8Q1097.3 55.8 1098.6 64.7Q1099.9 55.8 1098.6 46.8zM1098.6 68.7Q1097.3 77.5 1098.6 86.2Q1099.9 77.5 1098.6 68.7zM1103.5 43.9Q1102.2 51.3 1103.5 58.8Q1104.8 51.3 1103.5 43.9zM1103.5 63.5Q1102.2 73.6 1103.5 83.8Q1104.8 73.6 1103.5 63.5z" fill="var(--gi)"/><circle cx="1058.9" cy="21.5" r="4.7" fill="var(--gr)" stroke="var(--gi)" stroke-width="3" stroke-linejoin="round"/><circle cx="1018" cy="49.2" r="4.7" fill="var(--gr)" stroke="var(--gi)" stroke-width="3" stroke-linejoin="round"/><circle cx="1094.9" cy="34.1" r="4.7" fill="var(--gr)" stroke="var(--gi)" stroke-width="3" stroke-linejoin="round"/><path d="M150 161Q137.7 151.6 122.9 147.3Q135.2 156.6 150 161zM150 161Q141.6 149.2 129.4 141.5Q137.8 153.3 150 161zM150 161Q144.2 146 133.6 133.9Q139.4 148.9 150 161zM150 161Q149.4 148.2 143.5 136.8Q144 149.6 150 161zM150 161Q152.8 145.6 150 130.1Q147.2 145.6 150 161zM150 161Q156.9 146.5 158.4 130.6Q151.5 145 150 161zM150 161Q160.7 148.7 166.7 133.4Q156 145.8 150 161zM150 161Q161 154.3 168.1 143.5Q157.1 150.3 150 161zM150 161Q162.1 157.7 171.5 149.5Q159.4 152.8 150 161z" fill="var(--gi)"/><path d="M690 161Q679.2 152.6 666.1 148.6Q677 156.9 690 161zM690 161Q684.3 151.9 675.3 146.2Q680.9 155.3 690 161zM690 161Q684.6 147.4 675.2 136.2Q680.5 149.8 690 161zM690 161Q688.6 146.8 682.6 133.8Q684 148 690 161zM690 161Q692.4 150.5 690 139.9Q687.6 150.5 690 161zM690 161Q695.1 151 695.6 139.7Q690.5 149.8 690 161zM690 161Q698.7 150.9 703.4 138.3Q694.6 148.4 690 161zM690 161Q699.2 155.2 705.1 145.9Q695.8 151.8 690 161zM690 161Q699.4 158.3 706.5 151.5Q697 154.2 690 161z" fill="var(--gi)"/><path d="M980 161Q967.8 151.7 953.1 147.4Q965.3 156.7 980 161zM980 161Q972.4 149.9 961 142.8Q968.6 153.9 980 161zM980 161Q974.4 146.3 964 134.5Q969.6 149.2 980 161zM980 161Q979.6 148.7 973.8 137.9Q974.2 150.2 980 161zM980 161Q982.8 147.4 980 133.9Q977.2 147.4 980 161zM980 161Q986.7 147.2 988 131.9Q981.3 145.7 980 161zM980 161Q988 152.7 991.1 141.6Q983.1 149.9 980 161zM980 161Q990.5 154.7 997.1 144.3Q986.6 150.7 980 161zM980 161Q993.9 157 1005.3 148Q991.4 152 980 161z" fill="var(--gi)"/><path d="M1230 161Q1219.2 152.7 1206.2 148.6Q1217 156.9 1230 161zM1230 161Q1221.5 149.6 1209.6 141.7Q1218.2 153.1 1230 161zM1230 161Q1227.1 150.9 1219.9 143.2Q1222.9 153.3 1230 161zM1230 161Q1229.1 148.5 1223.6 137.3Q1224.5 149.8 1230 161zM1230 161Q1232.4 147.5 1230 133.9Q1227.6 147.5 1230 161zM1230 161Q1235.5 149.8 1236.4 137.3Q1230.9 148.5 1230 161zM1230 161Q1238.6 151 1243.1 138.7Q1234.5 148.6 1230 161zM1230 161Q1239 155.4 1244.5 146.4Q1235.6 152 1230 161zM1230 161Q1239.3 158.4 1246.2 151.6Q1236.9 154.2 1230 161z" fill="var(--gi)"/></svg></div>
+  <footer class="foot"><div class="w"><img src="CAT-SERTAO-SEM-FUNDO.png" alt=""><p><b>Centro de Atividades Técnicas do Sertão</b><br>Site autorizado exclusivamente para uso interno do efetivo do CAT Sertão, CBMPE. É vedada a divulgação a pessoas externas à corporação.<br>© <span id="footer-year"></span> Corpo de Bombeiros Militar de Pernambuco</p></div></footer>
 
-      </main>
-    </div>
-  </div>
-
-  <footer class="bottom pad-x">
-    <div class="bottom-inner wrap">
-      <img src="CAT-SERTAO-SEM-FUNDO.png" alt="">
-      <div style="line-height:1.5;">
-        <div class="bottom-org">CAT Sertão — CBMPE</div>
-        <div>Centro de Atividades Técnicas do Sertão · Uso interno da corporação</div>
-      </div>
-      <div class="bottom-copy">© <span id="footer-year"></span> Corpo de Bombeiros Militar de Pernambuco</div>
-    </div>
-  </footer>
-
+  <nav class="tabs" aria-label="Atalhos">
+    <a href="#satecs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-5-6-7-8-7-12a7 7 0 0114 0c0 4-2 6-7 12z"/><path d="M12 9v.1"/></svg>Unidades</a>
+    <a href="#ferramentas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>Ferramentas</a>
+    <a href="#termo-section" id="tab-termo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7"/></svg>Termos</a>
+    <a href="#atendimento" id="tab-assistente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/></svg>Assistente</a>
+    <a href="#documentos" id="tab-mais"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Mais</a>
+  </nav>
 </div>
 
+<script src="mapa-municipios.js"></script>
 <script src="common.js"></script>
 <script>
 (function () {
@@ -263,14 +187,9 @@
   var escapeHtml = CatAuth.escapeHtml;
   var normalizar = CatAuth.normalizar;
 
-  // nav-rti/nav-triagem (sidebar de quem já logou) NÃO são setados aqui --
-  // desde que a sidebar passou a ser gerada por CatAuth.montarSidebarItens()
-  // (mais abaixo neste script), esses elementos não existem ainda neste
-  // ponto do código; setar .href causava TypeError (elemento null) que
-  // interrompia TODO o resto do script síncrono -- inclusive o listener do
-  // formulário de login, quebrando o login inteiro. CatAuth.aplicarPerfil()
-  // já cuida do href certo desses dois toda vez que roda (showApp/
-  // tentarRevalidar), depois que a sidebar já existe.
+  // nav-rti/nav-triagem (ferramentas de quem já logou) NÃO são setados aqui --
+  // CatAuth.aplicarPerfil() cuida do href certo desses dois toda vez que roda
+  // (showApp/tentarRevalidar).
   //
   // Mapa de OCI (visualização) e Triagem de Riscos são públicos: qualquer
   // pessoa pode acessá-los sem login, direto da tela de login -- estes dois
@@ -308,7 +227,7 @@
     // toda a IIFE já ter rodado), então funciona.
     if (!chatBoxEl.classList.contains('u-hidden')) {
       hide(chatBoxEl);
-      chatOpenBtn.textContent = '💬 Abrir assistente virtual';
+      chatOpenBtn.textContent = 'Abrir assistente virtual';
     }
     chatBtn.disabled = true;
     chatBtn.title = 'Indisponível offline — requer conexão.';
@@ -316,6 +235,9 @@
     var termoRefreshBtn = document.getElementById('termo-refresh');
     termoRefreshBtn.disabled = true;
     hide(termoTableEl);
+    hide(document.getElementById('termo-filtros'));
+    hide(document.getElementById('termo-pagination'));
+    hide(document.getElementById('termo-alerta'));
     show(termoStatusEl);
     termoStatusEl.textContent = 'Indisponível offline — requer conexão.';
 
@@ -390,7 +312,7 @@
     CatAuth.requireSession(null).then(function (s) {
       session = s;
       sairModoOffline();
-      CatAuth.aplicarPerfil(session, { termoSectionId: 'termo-section' });
+      aplicarPerfil();
       if (session.perfil === 'admin_master' || session.perfil === 'admin') carregarTermo();
     }, function (err) {
       // network_error de novo: continua offline, tenta na próxima
@@ -399,6 +321,17 @@
       // fingir que está tudo bem -- desloga de verdade.
       if (err.code !== 'network_error') showGate();
     });
+  }
+
+  // Regra de perfil compartilhada (common.js) + o que só existe nesta página:
+  // os atalhos do celular e o título da lista de páginas internas.
+  function aplicarPerfil() {
+    CatAuth.aplicarPerfil(session, { termoSectionId: 'termo-section' });
+    var admin = session.perfil === 'admin_master' || session.perfil === 'admin';
+    toggle(document.getElementById('tab-termo'), admin);
+    toggle(document.getElementById('tab-assistente'), !admin);
+    document.getElementById('tab-mais').setAttribute('href', admin ? '#atendimento' : '#documentos');
+    document.getElementById('admin-titulo').textContent = admin ? 'Administração' : 'Sua conta';
   }
 
   function atualizarAvisoOfflineGate() {
@@ -420,7 +353,7 @@
     // no badge -- compartilhado com conta.html/usuarios.html/log.html, ver
     // CatAuth.aplicarPerfil em common.js. termoSectionId é exclusivo de
     // index.html (as páginas utilitárias não têm essa seção).
-    CatAuth.aplicarPerfil(session, { termoSectionId: 'termo-section' });
+    aplicarPerfil();
     renderSatecs(); // dados locais, funcionam igual online ou offline
     if (opts && opts.offline) {
       entrarModoOffline();
@@ -560,24 +493,9 @@
     location.reload();
   });
 
-  // Botão "voltar ao topo/menu" -- lógica compartilhada com as páginas
-  // utilitárias (I3 da auditoria), ver CatAuth.iniciarBotaoTopo em
-  // common.js (comentários detalhados do porquê estão lá). Título continua
-  // "Voltar ao menu" aqui (ver HTML do botão) -- CatAuth.iniciarBotaoTopo
-  // não mexe em título/aria-label, só no comportamento.
-  CatAuth.iniciarBotaoTopo();
-
-  // Itens da sidebar -- gerados a partir de uma lista única em common.js
-  // (antes eram HTML estático repetido nos 4 arquivos). index.html não tem
-  // "página atual" nessa lista (é a própria página com várias seções, não
-  // uma das páginas Usuários/LOG/Minha Conta) e os links de âncora usam o
-  // próprio "#id" (paginaBase vazio), diferente das páginas utilitárias.
-  document.getElementById('site-sidebar-list').innerHTML = CatAuth.montarSidebarItens({ paginaAtual: null, paginaBase: '' });
-
-  // Menu lateral recolhível (só aparece no mobile) -- lógica compartilhada
-  // com conta.html/usuarios.html/log.html, ver CatAuth.iniciarMenuLateral
-  // em common.js (comentários detalhados do porquê estão lá).
-  CatAuth.iniciarMenuLateral();
+  // O menu desta página é estático no HTML (barra do topo, atalhos do
+  // celular e a lista "Administração"); o menu lateral gerado por
+  // CatAuth.montarSidebarItens() continua nas páginas utilitárias.
 
   /* ===================== Assistente virtual (n8n chat) =====================
      Carrega o iframe só no primeiro clique do botão (não mais ao entrar na
@@ -596,7 +514,7 @@
   chatOpenBtn.addEventListener('click', function () {
     var abrindo = chatBoxEl.classList.contains('u-hidden');
     toggle(chatBoxEl, abrindo);
-    chatOpenBtn.textContent = abrindo ? '✕ Fechar assistente virtual' : '💬 Abrir assistente virtual';
+    chatOpenBtn.textContent = abrindo ? 'Fechar assistente virtual' : 'Abrir assistente virtual';
     if (abrindo && !chatInitialized) {
       chatInitialized = true;
       document.getElementById('chat-frame').src = 'chat.html';
@@ -649,7 +567,6 @@
   var SATECS = SATECS_RAW.map(function (s) {
     var email = s.email || DEFAULT_EMAIL;
     return Object.assign({}, s, {
-      accent: s.type === 'SATEC' ? 'var(--red)' : 'var(--navy-2)',
       hasContact: !!(s.contact && s.contact.trim()),
       email: email,
       mailto: 'mailto:' + email,
@@ -658,75 +575,154 @@
     });
   }).sort(function (a, b) { return (a.type === 'Posto' ? 1 : 0) - (b.type === 'Posto' ? 1 : 0); });
 
-  function satecCardHtml(s) {
-    var addrHtml = s.addresses.map(function (addr) {
-      return '<div class="satec-addr-item"><span class="sq"></span><span>' + escapeHtml(addr) + '</span></div>';
-    }).join('');
-    var munisHtml = s.municipios.map(function (m) {
-      return '<span>' + escapeHtml(m) + '</span>';
-    }).join('');
-    var contactHtml = s.hasContact
-      ? '<div><span style="color:var(--muted-3);">Responsável:</span> <strong style="color:var(--ink);">' + escapeHtml(s.contact) + '</strong></div>'
-      : '';
-    var noteHtml = s.note ? '<div class="note">' + escapeHtml(s.note) + '</div>' : '';
+  // Cor da unidade = SATEC do mapa. O Posto usa a cor da SATEC que atende a
+  // cidade dele.
+  SATECS.forEach(function (s) {
+    var satec = s.type === 'SATEC' ? s : SATECS.find(function (o) {
+      return o.type === 'SATEC' && o.municipios.indexOf(s.city) !== -1;
+    });
+    s.grupo = parseInt(satec.tag, 10);
+  });
 
-    // accent/wa/mapUrl/mailto vêm de SATECS_RAW, uma constante local hoje --
-    // inofensivo agora, mas escapado do mesmo jeito que os outros campos
-    // (tag/city/mode/phone/email) pra não depender disso continuar sendo
-    // verdade se essa lista um dia vier de uma planilha/API.
-    return (
-      '<div class="satec-card">' +
-        '<div class="satec-accent" style="background:' + escapeHtml(s.accent) + ';"></div>' +
-        '<div class="satec-body">' +
-          '<div class="satec-head">' +
-            '<span class="satec-tag" style="background:' + escapeHtml(s.accent) + ';">' + escapeHtml(s.tag) + '</span>' +
-            '<div class="satec-city">' + escapeHtml(s.city) + '</div>' +
-          '</div>' +
-          '<div class="satec-addr">' + addrHtml + '</div>' +
-          '<div class="satec-meta">' + contactHtml + '<div>' + escapeHtml(s.mode) + '</div>' + noteHtml + '</div>' +
-          '<div class="satec-munis-block" style="display:flex; flex-direction:column; gap:8px;">' +
-            '<div class="satec-munis-label">Municípios atendidos · ' + s.municipios.length + '</div>' +
-            '<div class="satec-munis">' + munisHtml + '</div>' +
-          '</div>' +
-          '<a class="satec-btn wa" href="' + escapeHtml(s.wa) + '" target="_blank" rel="noopener"><span class="dot"></span>WhatsApp · ' + escapeHtml(s.phone) + '</a>' +
-          '<a class="satec-btn map" href="' + escapeHtml(s.mapUrl) + '" target="_blank" rel="noopener">Ver no mapa</a>' +
-          '<a class="satec-btn mail" href="' + escapeHtml(s.mailto) + '">E-mail · ' + escapeHtml(s.email) + '</a>' +
-        '</div>' +
-      '</div>'
-    );
+  // Grafias que o morador usa e que não estão na lista oficial acima.
+  var GRAFIAS = { 'Belém de São Francisco': 'belem do sao francisco', 'Iguaracy': 'iguaraci' };
+  // Onde fica o rótulo de cada SATEC no mapa (quadro 1000 x 468).
+  var ROTULOS_SATEC = { 3: [628, 206], 5: [225, 105] };
+
+  var satecBuscaEl = document.getElementById('satec-search');
+  var satecSugEl = document.getElementById('satec-sugestoes');
+  var satecSel = null; // null | { municipio, texto } | { unidade, texto }
+  var satecSugestoes = [];
+
+  function plural(n, um, varios) { return n + ' ' + (n === 1 ? um : varios); }
+
+  function satecSelo(s) {
+    return '<span class="sw c' + s.grupo + '">' + (s.type === 'Posto' ? 'P' : s.grupo + 'ª') + '</span>';
   }
 
+  // Campos escapados mesmo vindo de uma constante local -- pra não depender
+  // disso continuar sendo verdade se a lista um dia vier de uma planilha/API.
+  function satecCardHtml(s, municipio) {
+    var munis = s.type === 'Posto' ? '' :
+      '<details' + (municipio ? '' : ' open') + '><summary>' + plural(s.municipios.length, 'município atendido', 'municípios atendidos') + '</summary><p>' +
+      escapeHtml(s.municipios.join(', ')) + '</p></details>';
+    return '<article><div class="hd">' + satecSelo(s) + '<div><small>' + escapeHtml(s.tag) + '</small><h3>' + escapeHtml(s.city) + '</h3></div></div>' +
+      '<p>' + escapeHtml(s.mode) + (s.note ? '. ' + escapeHtml(s.note) : '') + '</p>' +
+      s.addresses.map(function (a) { return '<p>' + escapeHtml(a) + '</p>'; }).join('') +
+      (s.hasContact ? '<p>Responsável: <b>' + escapeHtml(s.contact) + '</b></p>' : '') +
+      '<p>WhatsApp <b>' + escapeHtml(s.phone) + '</b></p><p style="overflow-wrap:anywhere;">' + escapeHtml(s.email) + '</p>' +
+      '<div class="act"><a class="btn-red" href="' + escapeHtml(s.wa) + '" target="_blank" rel="noopener">Chamar no WhatsApp</a>' +
+      '<a class="btn-ghost" href="' + escapeHtml(s.mapUrl) + '" target="_blank" rel="noopener">Mapa</a>' +
+      '<a class="btn-ghost" href="' + escapeHtml(s.mailto) + '">E-mail</a></div>' + munis + '</article>';
+  }
+
+  function rotuloMapa(x, y, html, classe) {
+    return '<span class="lab ' + classe + '" style="left:' + (x / 10) + '%;top:' + (y / 4.68).toFixed(1) + '%">' + html + '</span>';
+  }
+
+  // Desenha lista (ou unidade escolhida) e mapa conforme satecSel.
   function renderSatecs() {
-    var cru = document.getElementById('satec-search').value.trim();
-    var q = normalizar(cru);
-    var filtered = q
-      ? SATECS.filter(function (s) {
-          return normalizar(s.city + ' ' + s.tag + ' ' + s.contact + ' ' + s.municipios.join(' ')).indexOf(q) !== -1;
-        })
-      : SATECS;
-
-    document.getElementById('satec-count').textContent = filtered.length + ' unidade(s)';
+    var municipio = satecSel && satecSel.municipio;
+    var unidade = satecSel && satecSel.unidade;
+    var achadas = municipio
+      ? SATECS.filter(function (s) { return s.municipios.indexOf(municipio) !== -1; })
+      : (unidade ? [unidade] : []);
     var gridEl = document.getElementById('satec-grid');
-    var emptyEl = document.getElementById('satec-empty');
 
-    if (filtered.length === 0) {
-      hide(gridEl);
-      show(emptyEl);
-      // Mensagem usa o texto CRU (não normalizado): "normalizar()" tira
-      // acento e caixa pra comparar, mas ecoar isso na mensagem confundia
-      // quem buscou "São José" e via "sao jose" na resposta.
-      emptyEl.textContent = 'Nenhuma unidade encontrada para “' + cru + '”.';
+    if (achadas.length) {
+      gridEl.innerHTML = '<div class="res">' + achadas.map(function (s) { return satecCardHtml(s, municipio); }).join('') + '</div>' +
+        '<button type="button" class="lk" id="satec-todas">Ver todas as unidades</button>';
     } else {
-      show(gridEl);
-      hide(emptyEl);
-      gridEl.innerHTML = filtered.map(satecCardHtml).join('');
+      gridEl.innerHTML = '<ul class="units">' + SATECS.map(function (s, i) {
+        return '<li><button type="button" data-unidade="' + i + '">' + satecSelo(s) + '<span><b>' + escapeHtml(s.city) + '</b></span><small>' +
+          (s.type === 'Posto' ? 'Posto' : plural(s.municipios.length, 'município', 'municípios')) + '</small></button></li>';
+      }).join('') + '</ul>';
     }
+    document.getElementById('satec-find').classList.toggle('has', achadas.length > 0);
+
+    var grupo = achadas.length ? achadas[0].grupo : 0;
+    var destaque = municipio || (unidade && unidade.type === 'Posto' ? unidade.city : null);
+    var lugar = function (nome) { return MAPA_MUNICIPIOS.find(function (m) { return m[0] === nome; }); };
+    // O município em destaque vai por último, pra borda dele ficar por cima.
+    document.getElementById('mapa-g').innerHTML = MAPA_MUNICIPIOS.map(function (m, i) {
+      return { m: m, i: i, alvo: m[0] === destaque };
+    }).sort(function (a, b) { return a.alvo - b.alvo; }).map(function (o) {
+      return '<path class="m' + o.m[1] + (grupo && o.m[1] !== grupo ? ' dim' : '') + (o.alvo ? ' pick' : '') + '" data-i="' + o.i + '" d="' + o.m[2] + '"><title>' + escapeHtml(o.m[0]) + ', ' + o.m[1] + 'ª SATEC</title></path>';
+    }).join('');
+
+    var rotulos;
+    if (destaque) {
+      var d = lugar(destaque);
+      rotulos = rotuloMapa(d[3], d[4], escapeHtml(destaque), d[4] < 110 ? 'x b' : 'x');
+    } else {
+      rotulos = SATECS.filter(function (s) { return !grupo || s.grupo === grupo; }).map(function (s) {
+        var cidade = s.city.split('/')[0].trim();
+        if (s.type === 'Posto') { var p = lugar(cidade); return rotuloMapa(p[3], p[4], 'Posto', 'p'); }
+        var fixo = ROTULOS_SATEC[s.grupo] || lugar(cidade).slice(3);
+        return rotuloMapa(fixo[0], fixo[1], s.grupo + 'ª<i style="font-style:normal"> ' + escapeHtml(s.city) + '</i>', '');
+      }).join('');
+    }
+    document.getElementById('mapa-rotulos').innerHTML = rotulos;
   }
 
-  // Sem debounce, cada tecla digitada refazia o innerHTML dos 7 cards (e os
-  // ~80 chips de município dentro deles) na hora -- 120ms de espera depois
-  // da última tecla é imperceptível pra quem digita, mas evita re-renderizar
-  // a cada caractere de uma digitação rápida.
+  function buscarSatec(texto) {
+    var q = normalizar(texto).trim();
+    if (!q) return [];
+    var munis = MAPA_MUNICIPIOS.filter(function (m) {
+      return normalizar(m[0]).indexOf(q) !== -1 || (GRAFIAS[m[0]] || '').indexOf(q) !== -1;
+    }).sort(function (a, b) {
+      // Quem COMEÇA com o que foi digitado vem antes de quem só contém.
+      return (normalizar(b[0]).indexOf(q) === 0) - (normalizar(a[0]).indexOf(q) === 0) || a[0].localeCompare(b[0], 'pt');
+    }).map(function (m) { return { municipio: m[0], texto: m[0], nota: m[1] + 'ª SATEC' }; });
+    var unidades = SATECS.filter(function (s) {
+      return normalizar(s.tag + ' ' + s.city + ' ' + s.contact).indexOf(q) !== -1;
+    }).map(function (s) { return { unidade: s, texto: s.tag + (s.type === 'Posto' ? ' de ' : ', ') + s.city, nota: 'Unidade' }; });
+    return munis.concat(unidades).slice(0, 6);
+  }
+
+  function sugerirSatec() {
+    var cru = satecBuscaEl.value.trim();
+    satecSugestoes = buscarSatec(cru);
+    toggle(satecSugEl, !!cru);
+    // A mensagem usa o texto CRU (não normalizado): ecoar "sao jose" pra quem
+    // digitou "São José" confundia.
+    satecSugEl.innerHTML = satecSugestoes.length ? satecSugestoes.map(function (s, i) {
+      return '<li><button type="button" data-sugestao="' + i + '">' + escapeHtml(s.texto) + '<small>' + escapeHtml(s.nota) + '</small></button></li>';
+    }).join('') : '<li><p>Nenhuma unidade encontrada para “' + escapeHtml(cru) + '”. Confira a grafia.</p></li>';
+  }
+
+  function escolherSatec(escolha) {
+    satecSel = escolha;
+    satecBuscaEl.value = escolha ? escolha.texto : '';
+    hide(satecSugEl);
+    renderSatecs();
+  }
+
+  satecBuscaEl.addEventListener('focus', function () { satecBuscaEl.select(); });
+  satecBuscaEl.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') hide(satecSugEl);
+    if (e.key !== 'Enter') return;
+    e.preventDefault();
+    var primeira = buscarSatec(satecBuscaEl.value)[0]; // não espera o debounce
+    if (primeira) escolherSatec(primeira);
+  });
+  satecSugEl.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-sugestao]');
+    if (b) escolherSatec(satecSugestoes[b.dataset.sugestao]);
+  });
+  document.getElementById('satec-grid').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-unidade]');
+    if (b) { var s = SATECS[b.dataset.unidade]; escolherSatec({ unidade: s, texto: s.tag + (s.type === 'Posto' ? ' de ' : ', ') + s.city }); }
+    if (e.target.closest('#satec-todas')) { escolherSatec(null); satecBuscaEl.focus(); }
+  });
+  document.getElementById('mapa-g').addEventListener('click', function (e) {
+    var p = e.target.closest('path');
+    if (p) { var nome = MAPA_MUNICIPIOS[p.dataset.i][0]; escolherSatec({ municipio: nome, texto: nome }); }
+  });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.sbox')) hide(satecSugEl); });
+
+  // 120ms de espera depois da última tecla é imperceptível pra quem digita, e
+  // evita redesenhar a cada caractere de uma digitação rápida.
   function debounce(fn, atraso) {
     var t;
     return function () {
@@ -736,7 +732,11 @@
     };
   }
 
-  document.getElementById('satec-search').addEventListener('input', debounce(renderSatecs, 120));
+  satecBuscaEl.addEventListener('input', debounce(function () {
+    // Texto novo invalida a unidade que estava na tela.
+    if (satecSel && satecBuscaEl.value !== satecSel.texto) { satecSel = null; renderSatecs(); }
+    if (!satecSel) sugerirSatec();
+  }, 120));
 
   /* ===================== Termo de Compromisso — visível para admin_master/admin ===================== */
   var termoStatusEl = document.getElementById('termo-status');
@@ -744,6 +744,7 @@
   var termoRows = [];
   var termoPaginaAtual = 1;
   var termoPorPagina = 3; // padrão pedido: só 3 na página principal
+  var termoFiltro = 'abertos';
 
   // "EM VIGOR ATÉ" (ou qualquer variação com "vigor"/"venc" no nome) é a
   // coluna que decide a ordem do Termo: mais perto de vencer primeiro.
@@ -782,85 +783,108 @@
     });
   }
 
-  // As colunas do Termo vêm de uma planilha externa (n8n), em ordem que não
-  // controlamos daqui. No mobile (cards empilhados), em vez de esconder por
-  // posição -- o que poderia esconder justamente a Situação -- escolhemos por
-  // nome: Situação (sempre, se existir) + uma coluna de data (se existir) +
-  // a primeira coluna restante, até completar 3.
-  function colunasPrioritariasMobile(headers) {
-    var colSituacao = colunaSituacaoTermo(headers);
-    var colData = headers.find(function (h) {
-      return h !== colSituacao && normalizar(h).indexOf('data') !== -1;
-    });
-    // Procura explicitamente por nome/responsável/unidade antes de cair no
-    // fallback posicional -- se a planilha começar por carimbo de hora ou
-    // ID, o card no celular mostrava 3 campos e nenhum nome de quem é o
-    // registro.
-    var colNome = headers.find(function (h) {
-      if (h === colSituacao || h === colData) return false;
-      var norm = normalizar(h);
-      return norm.indexOf('nome') !== -1 || norm.indexOf('respons') !== -1 || norm.indexOf('unidade') !== -1;
-    });
-    var prioritarias = [colSituacao, colNome, colData].filter(Boolean);
-    // Checar o limite ANTES de empurrar: com Situação, Nome e Data já
-    // encontradas (3), o some() empurrava mais um header antes de checar a
-    // condição de parada -- o card no celular acabava com 4 campos, não 3.
-    headers.some(function (h) {
-      if (prioritarias.length >= 3) return true;
-      if (prioritarias.indexOf(h) === -1) prioritarias.push(h);
-      return prioritarias.length >= 3;
-    });
-    return prioritarias;
+  // As colunas do Termo vêm de uma planilha externa (n8n), em ordem e nomes
+  // que não controlamos daqui. A linha mostra prazo, nome e unidade, achados
+  // pelo nome da coluna; o registro inteiro fica em "Ver todos os campos",
+  // pra nada sumir se a planilha mudar.
+  function colunasTermo(row) {
+    var headers = Object.keys(row).filter(function (h) { return h !== '_row'; });
+    var achar = function (partes, fora) {
+      return headers.find(function (h) {
+        return fora.indexOf(h) === -1 && partes.some(function (p) { return normalizar(h).indexOf(p) !== -1; });
+      });
+    };
+    var situacao = colunaSituacaoTermo(headers), vencimento = colunaVencimentoTermo(headers);
+    var fora = [situacao, vencimento];
+    var unidade = achar(['unidade', 'satec'], fora);
+    var nome = achar(['nome', 'razao'], fora.concat(unidade)) || achar(['respons'], fora.concat(unidade)) ||
+      headers.find(function (h) { return fora.concat(unidade).indexOf(h) === -1; }) || headers[0];
+    return { todas: headers, situacao: situacao, vencimento: vencimento, unidade: unidade, nome: nome };
   }
 
-  // Recebe as linhas JÁ filtradas (busca) e paginadas (Termo é a única
-  // tabela que usa isto hoje) -- quem filtra/pagina e decide qual das duas
-  // mensagens de vazio ("nada carregado" vs. "nada encontrado pra essa
-  // busca") se aplica é o chamador (renderTermoTable), porque só ele sabe o
-  // total antes do recorte de página.
-  function renderTableGeneric(rows, tableEl, statusEl, emptyMsg, actionsBuilder) {
+  // Dias até vencer, contando dias de calendário (0 = vence hoje; negativo =
+  // vencido). null quando não há data legível.
+  function diasParaVencer(row, col) {
+    var ts = col.vencimento ? timestampVencimentoTermo(row[col.vencimento]) : Infinity;
+    if (!isFinite(ts)) return null;
+    var fim = new Date(ts), hoje = new Date();
+    return Math.round((Date.UTC(fim.getFullYear(), fim.getMonth(), fim.getDate()) - Date.UTC(hoje.getFullYear(), hoje.getMonth(), hoje.getDate())) / 864e5);
+  }
+
+  function termoConcluido(row, col) {
+    return !!col.situacao && normalizar(row[col.situacao]).trim() === 'concluido';
+  }
+
+  var TERMO_FILTROS = [
+    { id: 'abertos', rotulo: 'Em aberto', passa: function (r, c) { return !termoConcluido(r, c); } },
+    { id: 'vencidos', rotulo: 'Vencidos', passa: function (r, c) { var d = diasParaVencer(r, c); return !termoConcluido(r, c) && d !== null && d < 0; } },
+    { id: 'logo', rotulo: 'Vencem em 30 dias', passa: function (r, c) { var d = diasParaVencer(r, c); return !termoConcluido(r, c) && d !== null && d >= 0 && d <= 30; } },
+    { id: 'concluidos', rotulo: 'Concluídos', passa: termoConcluido },
+    { id: 'todos', rotulo: 'Todos', passa: function () { return true; } }
+  ];
+  function contarTermos(id) {
+    if (!termoRows.length) return 0;
+    var col = colunasTermo(termoRows[0]), f = TERMO_FILTROS.find(function (x) { return x.id === id; });
+    return termoRows.filter(function (r) { return f.passa(r, col); }).length;
+  }
+
+  function prazoTermo(row, col) {
+    if (termoConcluido(row, col)) return 'Concluído';
+    var d = diasParaVencer(row, col);
+    if (d === null) return 'Sem prazo legível';
+    if (d < 0) return 'Venceu há ' + plural(-d, 'dia', 'dias');
+    return d === 0 ? 'Vence hoje' : 'Vence em ' + plural(d, 'dia', 'dias');
+  }
+
+  // Recebe as linhas JÁ filtradas e paginadas; quem decide a mensagem de vazio
+  // é o chamador (renderTermoTable), porque só ele sabe o total.
+  function renderTermoLista(rows, emptyMsg) {
     if (rows.length === 0) {
-      hide(tableEl);
-      show(statusEl);
-      statusEl.textContent = emptyMsg;
+      hide(termoTableEl);
+      show(termoStatusEl);
+      termoStatusEl.textContent = emptyMsg;
       return;
     }
-
-    hide(statusEl);
-    // _row (índice interno da planilha, usado só pra identificar a linha ao
-    // salvar edições) não é uma coluna visível em lugar nenhum.
-    var headers = Object.keys(rows[0]).filter(function (h) { return h !== '_row'; });
-    var colSituacao = colunaSituacaoTermo(headers);
-    var prioritarias = colunasPrioritariasMobile(headers);
-    var thead = '<thead><tr>' + headers.map(function (h) {
-      return '<th' + (prioritarias.indexOf(h) !== -1 ? ' class="col-mobile-key"' : '') + '>' + escapeHtml(h) + '</th>';
-    }).join('') + (actionsBuilder ? '<th></th>' : '') + '</tr></thead>';
-    var tbody = '<tbody>' + rows.map(function (row) {
-      return '<tr>' + headers.map(function (h) {
-        var cls = prioritarias.indexOf(h) !== -1 ? ' class="col-mobile-key"' : '';
-        var valor = row[h] == null ? '' : row[h];
-        if (h === colSituacao && valor !== '') {
-          var normalizada = normalizar(valor);
-          var pillClass = normalizada === 'concluido' ? 'ativo' : 'inativo';
-          valor = '<span class="status-pill ' + pillClass + '">' + escapeHtml(valor) + '</span>';
-          return '<td' + cls + ' data-label="' + escapeHtml(h) + '">' + valor + '</td>';
-        }
-        return '<td' + cls + ' data-label="' + escapeHtml(h) + '">' + escapeHtml(valor) + '</td>';
-      }).join('') + (actionsBuilder ? '<td class="termo-actions-cell" data-label="Ações"></td>' : '') + '</tr>';
-    }).join('') + '</tbody>';
-    tableEl.innerHTML = thead + tbody;
-    show(tableEl);
-
-    if (actionsBuilder) {
-      var cells = tableEl.querySelectorAll('tbody .termo-actions-cell');
-      rows.forEach(function (row, i) { actionsBuilder(cells[i], row); });
-    }
+    hide(termoStatusEl);
+    var col = colunasTermo(rows[0]);
+    var txt = function (row, h) { return h && row[h] != null ? String(row[h]) : ''; };
+    termoTableEl.innerHTML = rows.map(function (row) {
+      var d = diasParaVencer(row, col), feito = termoConcluido(row, col);
+      var linha2 = [txt(row, col.unidade), txt(row, col.vencimento) && 'até ' + txt(row, col.vencimento), !feito && txt(row, col.situacao) && 'situação: ' + txt(row, col.situacao)].filter(Boolean).join(', ');
+      return '<li class="' + (feito ? 'ok' : (d !== null && d < 0 ? 'late' : '')) + '"><span class="d">' + prazoTermo(row, col) + '</span>' +
+        '<span><b>' + escapeHtml(txt(row, col.nome)) + '</b><small>' + escapeHtml(linha2) + '</small></span><span class="act"></span>' +
+        '<details><summary>Ver todos os campos</summary><dl>' + col.todas.map(function (h) {
+          return '<div><dt>' + escapeHtml(h) + '</dt><dd>' + (escapeHtml(txt(row, h)) || '—') + '</dd></div>';
+        }).join('') + '</dl></details></li>';
+    }).join('');
+    show(termoTableEl);
+    var cells = termoTableEl.querySelectorAll('.act');
+    rows.forEach(function (row, i) { buildTermoActions(cells[i], row); });
   }
 
-  // Mesma lógica de busca que renderTableGeneric usava internamente antes
-  // (excluindo _row) -- extraída pra cá porque agora precisa rodar ANTES da
-  // paginação (a página é um recorte do resultado já filtrado, não da
-  // planilha inteira).
+  function renderTermoFiltros() {
+    var el = document.getElementById('termo-filtros');
+    toggle(el, termoRows.length > 0);
+    el.innerHTML = TERMO_FILTROS.map(function (f) {
+      return '<button type="button" class="chip" data-filtro="' + f.id + '" aria-pressed="' + (f.id === termoFiltro) + '">' + f.rotulo + ' (' + contarTermos(f.id) + ')</button>';
+    }).join('');
+    var vencidos = contarTermos('vencidos'), logo = contarTermos('logo');
+    var partes = [];
+    if (vencidos) partes.push('<b>' + plural(vencidos, 'termo vencido', 'termos vencidos') + '</b>');
+    if (logo) partes.push((vencidos ? '' : '<b>') + plural(logo, (vencidos ? '' : 'termo ') + 'vence', (vencidos ? '' : 'termos ') + 'vencem') + ' em 30 dias' + (vencidos ? '' : '</b>'));
+    document.getElementById('termo-alerta-texto').innerHTML = partes.join(' e ');
+    toggle(document.getElementById('termo-alerta'), partes.length > 0);
+  }
+  document.getElementById('termo-filtros').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-filtro]');
+    if (!b) return;
+    termoFiltro = b.dataset.filtro;
+    termoPaginaAtual = 1;
+    renderTermoTable();
+  });
+
+  // Busca em todas as colunas (menos _row, índice interno). Roda ANTES da
+  // paginação: a página é um recorte do resultado já filtrado.
   function filtrarTermoPorBusca(rows, q) {
     if (!q) return rows;
     return rows.filter(function (row) {
@@ -896,7 +920,7 @@
 
     var btnConcluir = document.createElement('button');
     btnConcluir.type = 'button';
-    btnConcluir.className = 'btn-ghost';
+    btnConcluir.className = 'lk';
     btnConcluir.textContent = 'Concluir';
     btnConcluir.addEventListener('click', function () { concluirTermoRow(row); });
     cell.appendChild(btnConcluir);
@@ -904,11 +928,14 @@
 
   function renderTermoTable() {
     var q = normalizar(document.getElementById('termo-search').value.trim());
-    var filtrados = filtrarTermoPorBusca(termoRows, q);
+    renderTermoFiltros();
+    var col = termoRows.length ? colunasTermo(termoRows[0]) : null;
+    var filtro = TERMO_FILTROS.find(function (f) { return f.id === termoFiltro; });
+    var filtrados = filtrarTermoPorBusca(termoRows.filter(function (r) { return filtro.passa(r, col); }), q);
 
     var mensagemVazio = termoRows.length === 0
       ? 'Nenhum termo de compromisso registrado ainda.'
-      : 'Nenhum registro encontrado para essa busca.';
+      : (q ? 'Nenhum registro encontrado para essa busca neste filtro.' : 'Nenhum termo neste filtro.');
 
     var totalPaginas = Math.max(1, Math.ceil(filtrados.length / termoPorPagina));
     // Clampa em vez de deixar a página "sumir" -- acontece ao trocar pra um
@@ -920,13 +947,13 @@
     var inicio = (termoPaginaAtual - 1) * termoPorPagina;
     var paginaAtualRows = filtrados.slice(inicio, inicio + termoPorPagina);
 
-    renderTableGeneric(paginaAtualRows, termoTableEl, termoStatusEl, mensagemVazio, buildTermoActions);
+    renderTermoLista(paginaAtualRows, mensagemVazio);
     document.getElementById('termo-count').textContent = filtrados.length + ' registro(s)';
     atualizarPaginacaoTermo(filtrados.length, totalPaginas);
   }
 
   // Mostra a paginação só quando há algo pra paginar (mesma condição que
-  // deixa a tabela visível em renderTableGeneric) -- escondida junto com a
+  // deixa a lista visível em renderTermoLista) -- escondida junto com a
   // tabela nos dois casos de vazio (nada carregado / nada encontrado).
   function atualizarPaginacaoTermo(totalFiltrado, totalPaginas) {
     var painel = document.getElementById('termo-pagination');
@@ -1107,6 +1134,7 @@
   function carregarTermo() {
     show(termoStatusEl);
     hide(termoTableEl);
+    hide(document.getElementById('termo-pagination'));
     termoStatusEl.textContent = 'Carregando...';
     api({ action: 'obterTermo', token: session.token }).then(function (res) {
       if (!res.ok) {
@@ -1126,10 +1154,7 @@
   }
 
   document.getElementById('termo-refresh').addEventListener('click', carregarTermo);
-  // O D3 (rodada anterior) só cobriu satec-search -- renderTermoTable é mais
-  // caro que renderSatecs (refaz o innerHTML da tabela inteira E recria dois
-  // <button> com listener por linha em buildTermoActions), então digitar
-  // aqui engasgava mais do que engasgava nos SATECs.
+  // Com debounce: cada render refaz a lista e recria os botões de cada linha.
   document.getElementById('termo-search').addEventListener('input', debounce(function () {
     termoPaginaAtual = 1; // toda busca nova recomeça da primeira página do resultado
     renderTermoTable();

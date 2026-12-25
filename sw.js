@@ -9,7 +9,7 @@
 // site instalado fica preso na versão antiga (foi o que aconteceu com o CSS
 // cache-first anterior: uma correção publicada não chegava a quem já tinha
 // o Service Worker instalado).
-var CACHE_NAME = 'cat-sertao-v27';
+var CACHE_NAME = 'cat-sertao-v28';
 var CACHE_ASSETS = [
   './',
   './index.html',
@@ -21,6 +21,11 @@ var CACHE_ASSETS = [
   './eventos.html',
   './sistemas-preventivos.html',
   './sistemas-preventivos.js',
+  './sistemas-preventivos-visual.js',
+  './sistemas-preventivos.css',
+  './visual.css',
+  './portal.css',
+  './mapa-municipios.js',
   './save.html',
   './save.js',
   './style.css',
@@ -38,6 +43,10 @@ var CACHE_ASSETS = [
   './fonts/oswald-latin-ext.woff2',
   './fonts/public-sans-latin.woff2',
   './fonts/public-sans-latin-ext.woff2',
+  './fonts/patua-one-latin.woff2',
+  './fonts/fira-sans-400-latin.woff2',
+  './fonts/fira-sans-600-latin.woff2',
+  './fonts/fira-sans-700-latin.woff2',
   './CAT-SERTAO-SEM-FUNDO.png',
   './icon-512.png',
   './manifest.webmanifest'

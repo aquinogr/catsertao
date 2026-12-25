@@ -27,15 +27,20 @@ eventos.html                Controle de Eventos (planilha + TAC/MPPE) — abre e
   ferramentas de triagem PÚBLICAS (sem login) — ver seção própria abaixo
 sistemas-preventivos.html   Triagem de Sistemas Preventivos (COSCIP-PE)
 sistemas-preventivos.js       lógica e regras da triagem do COSCIP
+sistemas-preventivos-visual.js  lista de tipos com ícones, desenho do prédio e placas (não calcula nada)
+sistemas-preventivos.css      visual da triagem do COSCIP
 save.html                   Triagem SAVE — Sistema de Alimentação de Veículos Elétricos (NT 17)
 save.js                       lógica e regras da triagem da NT 17
 
 common.js                   sessão, chamadas à API, helpers — compartilhado por todas as páginas
-style.css                   estilos compartilhados por todas as páginas
+style.css                   estilos das páginas utilitárias, eventos, hermes e save
+visual.css                  base do visual novo (cores, fontes, botões): index.html e sistemas-preventivos.html
+portal.css                  visual de index.html
+mapa-municipios.js          contornos dos 65 municípios (IBGE) para o mapa de index.html
 chat.html                   iframe isolado do widget de chat (n8n)
 sw.js                       Service Worker (cache offline) — subir CACHE_NAME a cada publicação
 manifest.webmanifest        manifesto PWA
-fonts/                      Oswald e Public Sans em .woff2, servidas localmente
+fonts/                      Oswald, Public Sans, Patua One e Fira Sans em .woff2, servidas localmente
 content/tac-mppe.json       texto do TAC/MPPE exibido em eventos.html, separado do HTML/JS
 content/sistemas-preventivos.json   base do COSCIP: ocupações A–Q, matriz, tabelas e textos de ajuda
 content/mapa-sistemas-preventivos.xlsx   planilha-fonte oferecida para download na triagem
@@ -45,6 +50,13 @@ vendor/n8n-chat/            @n8n/chat 1.30.2 auto-hospedado (ver nota de seguran
 CAT-SERTAO-SEM-FUNDO.png    logo usado no cabeçalho/rodapé
 icon-512.png                ícone do PWA
 ```
+
+> **Dois visuais convivem por enquanto.** `index.html` e
+> `sistemas-preventivos.html` usam o visual novo (`visual.css` + CSS próprio);
+> as demais páginas seguem em `style.css`. O menu de `index.html` é estático
+> no HTML: página nova em `SIDEBAR_ITEMS` (`common.js`) precisa entrar lá
+> também. Município que mudar de SATEC muda em `SATECS_RAW` (`index.html`) e
+> em `mapa-municipios.js`.
 
 > **Ao publicar qualquer alteração, suba o `CACHE_NAME` em `sw.js`.** O
 > Service Worker é network-first para HTML/CSS/JS/JSON, mas o navegador só
